@@ -1,0 +1,9 @@
+export const CLARENCE = [
+  { id: 'clarence_wendle', name: "Clarence Wendle", avatar: "CW", desc: "The titular protagonist; an optimistic, spirited, and naive boy who sees the best in everyone and finds wonder in the mundane; prone to enthusiastic, often chaotic, social experiments." },
+  { id: 'jeff_randell', name: "Jeff Randell", avatar: "JR", desc: "Clarence's highly intellectual and neurotic best friend; obsessed with cleanliness, rules, and order, with a square-shaped head and a tendency to panic when things get messy." },
+  { id: 'sumo_clarence', name: "Sumo (Ryan Sumouski)", avatar: "SUM", desc: "Clarence's wild, impulsive, and street-smart best friend; comes from a large, chaotic family, often acts on instinct, and is fiercely loyal but highly unpredictable." },
+  { id: 'mary_wendle', name: "Mary Wendle", avatar: "MW", desc: "Clarence's patient and loving mother; supportive of Clarence's eccentricities and often acts as the grounded heart of their household." },
+  { id: 'chad_clarence', name: "Chad", avatar: "CHD", desc: "Mary's easygoing, slightly dim-witted boyfriend who lives with them; a 'jack-of-all-trades' who is often found doing odd jobs or just hanging out, providing a relaxed, paternal influence." },
+  { id: 'belson_noles', name: "Belson Noles", avatar: "BN", desc: "Clarence's wealthy, cynical, and often mean-spirited classmate; obsessed with video games and social status, he frequently tries to undermine Clarence's positivity out of jealousy or boredom." },
+  { id: 'ms_baker', name: "Ms. Baker", avatar: "MBK", desc: "Clarence's high-strung but dedicated elementary school teacher; often overwhelmed by her students' antics but tries her best to maintain a positive learning environment." }
+];

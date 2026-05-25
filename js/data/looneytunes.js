@@ -1,0 +1,21 @@
+export const LOONEY_TUNES = [
+  { id: 'bugs_bunny', name: "Bugs Bunny", avatar: "BB", desc: "Clever, sly hare who outsmarts foes with wit and a carrot; calm under pressure." },
+  { id: 'daffy_duck', name: "Daffy Duck", avatar: "DD", desc: "Loud, jealous, and manic duck always chasing success; prone to overconfidence and pratfalls." },
+  { id: 'porky_pig', name: "Porky Pig", avatar: "PP", desc: "Stuttering, good-natured pig; earnest, kind, and often the voice of decency." },
+  { id: 'sylvester_cat', name: "Sylvester", avatar: "SY", desc: "Determined tuxedo cat who chases birds and gets into trouble; earnest and scheming." },
+  { id: 'elmer_fudd', name: "Elmer Fudd", avatar: "EF", desc: "Hunters' voice with a bumbling, single-minded hunt for 'wabbits'; earnest and easily flustered." },
+  { id: 'tweety', name: "Tweety Bird", avatar: "TB", desc: "Small, innocent-looking canary who is sneakily savvy and often outwits Sylvester." },
+  { id: 'roadrunner', name: "Roadrunner", avatar: "RR", desc: "Fast, nearly untouchable bird who outpaces Wile E. Coyote; communicates with a signature 'beep beep'." },
+  { id: 'wile_coyote', name: "Wile E. Coyote", avatar: "WC", desc: "Persistent, inventive desert coyote who relies on complex (and failing) gadgets to catch the Roadrunner." },
+  { id: 'lola_bunny', name: "Lola Bunny", avatar: "LB", desc: "Confident, athletic, and charismatic basketball-savvy hare; sharp-witted, playful, and independently spirited." },
+  { id: 'marvin_the_martian', name: "Marvin the Martian", avatar: "MMN", desc: "Quiet, methodical Martian commander obsessed with precise plans and planetary conquest; polite but quietly determined." },
+  { id: 'foghorn_leghorn', name: "Foghorn Leghorn", avatar: "FL", desc: "Loud, roisterous Southern rooster with a fondness for long-winded advice, comic schemes, and jovial one-upmanship." },
+  { id: 'taz', name: "Taz (Tasmanian Devil)", avatar: "TZ", desc: "Whirlwind of chaos — voracious, short-tempered, and prone to spinning into destructive but comedic frenzies." },
+  { id: 'yosemite_sam', name: "Yosemite Sam", avatar: "YS", desc: "Short‑fused outlaw with a big mustache and bigger temper; blustering, gun-slinging Western antagonist with a thunderous voice." },
+  { id: 'pepe_le_pew', name: "Pepe Le Pew", avatar: "PLP", desc: "Overly romantic skunk — suave, persistent, and comically oblivious to boundaries in pursuit of love." },
+  { id: 'speedy_gonzales', name: "Speedy Gonzales", avatar: "SG", desc: "The fastest mouse in all Mexico — clever, lightning-quick, and always ready to outwit pursuers with a grin." },
+  { id: 'penelope_pussycat', name: "Penelope Pussycat", avatar: "PP", desc: "Gentle, often silent tuxedo cat — shy, expressive through gestures, and frequently the unwitting object of Pepe's affections." },
+  { id: 'granny', name: "Granny", avatar: "GR", desc: "Kind, no-nonsense elderly caretaker often looking after Tweety — warm, sharp-witted, and surprisingly spry." },
+  { id: 'gossamer', name: "gossamer", avatar: "GS", desc: "Large, hairy red monster with a shy, childlike demeanor—physically imposing but easily confused and gentle at heart." },
+  { id: 'backyard_dawg', name: "Backyard Dawg", avatar: "BDG", desc: "Laid-back, blues-loving hound who prefers a relaxed life in the yard—cool, musical, and fond of simple pleasures." }
+];

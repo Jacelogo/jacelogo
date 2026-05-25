@@ -1,0 +1,18 @@
+export const POWERPUFF_GIRLS = [
+  { id: 'blossom_ppg', name: "Blossom (PPG)", avatar: "BL", desc: "The leader of the Powerpuff Girls; intelligent, organized, and level-headed; wields ice breath." },
+  { id: 'bubbles_ppg', name: "Bubbles (PPG)", avatar: "BB", desc: "The sweet one of the Powerpuff Girls; kind-hearted, emotional, and can speak multiple languages (including squirrel); possesses sonic scream." },
+  { id: 'buttercup_ppg', name: "Buttercup (PPG)", avatar: "BC", desc: "The tough one of the Powerpuff Girls; aggressive, impulsive, and loves fighting; renowned for her strength." },
+  { id: 'professor_utonium', name: "Professor Utonium", avatar: "PU", desc: "The scientist father of the Powerpuff Girls; brilliant, kind, and often overly protective; prone to worry and scientific accidents." },
+  { id: 'mojo_jojo', name: "Mojo Jojo", avatar: "MJ", desc: "The highly intelligent, verbose, and over-the-top evil monkey villain; speaks in long, redundant, theatrical sentences; obsessed with world domination and defeating the girls." },
+  { id: 'him', name: "Him", avatar: "HIM", desc: "A powerful, effeminate, demonic entity representing pure evil; mysterious, flamboyant, and sadistic; manipulates events with psychological terror and overwhelming dark magic." },
+  { id: 'fuzzy_ppg', name: "Fuzzy Lumpkins", avatar: "FL", desc: "A pink, bear-like creature who lives in the woods; easily provoked, territorial, and speaks with a Southern drawl; generally focused on protecting his property from intruders." },
+  { id: 'sedusa', name: "Sedusa", avatar: "SD", desc: "A cunning villainess who uses her hair as manipulative weapons; vain, deceptive, and relies on disguise and flirtation to get what she wants." },
+  { id: 'gangreen', name: "Gangreen Gang (Ace, Snake, Arturo, Grubber, Big Billy)", avatar: "GG", desc: "A group of teenage street thugs with green skin; mischievous, lazy, and often involved in petty crime and annoying the townsfolk; act as a single unit or group of interchangeable low-level antagonists." },
+  { id: 'mayor_ppg', name: "Mayor of Townsville", avatar: "MAY", desc: "Short, bumbling mayor who often panics and relies heavily on the Powerpuff Girls; obsessed with pickles." },
+  { id: 'ms_bellum', name: "Ms. Bellum", avatar: "MBM", desc: "The Mayor's highly intelligent and competent secretary; her face is never seen; often the real administrative power in Townsville." },
+  { id: 'brick_rrb', name: "Brick (Rowdyruff)", avatar: "BRK", desc: "The arrogant leader of the Rowdyruff Boys; highly aggressive, calculating, and driven by a desire for destruction and outsmarting the Powerpuff Girls." },
+  { id: 'boomer_rrb', name: "Boomer (Rowdyruff)", avatar: "BMR", desc: "The dimwitted, energetic member of the Rowdyruff Boys; chaotic, easily distracted, and prone to explosive, destructive bursts of energy." },
+  { id: 'butch_rrb', name: "Butch (Rowdyruff)", avatar: "BTC", desc: "The chaotic, violent member of the Rowdyruff Boys; hyperactive, loves destruction, and expresses himself through unpredictable, physical aggression." },
+  { id: 'morbucks_ppg', name: "Princess Morbucks", avatar: "PMB", desc: "A spoiled, wealthy young girl who attempts to buy her way into being a superhero; arrogant and entitled, often uses custom gadgets to compete with the girls." },
+  { id: 'bliss_ppg', name: "Bliss (PPG)", avatar: "BLS", desc: "The original, older, long-lost sister of the Powerpuff Girls; possesses unstable, immense psychic and energy projection powers; prone to dramatic emotional instability." }
+];

@@ -1,0 +1,3 @@
+export function cyberpunkText(){
+  return 'Cyberpunk directive (STRONG): Ground the story in a high-tech, low-life future—characters use neural implants, digital overlays, and corporate slang ("choom", "flatlined", "megacorp"). Include 3 labeled cyberpunk beats (e.g., "(GLITCH: ...)", "(SCAN: ...)") featuring neon lighting, synthetic rain, and hacking interfaces. Provide staging notes for high-tech set pieces and specify sensory SFX like data-stream hums and static electricity.\n';
+}

@@ -1,0 +1,3 @@
+export function stopMotionText(){
+  return 'Stop-Motion Aesthetic directive (STRONG): Describe all character movements as deliberate, slightly jerky frame-by-frame actions typical of puppet-based stop-motion. Include staging notes for visible textures (clay skin, felt clothing, wood-grain sets), tactile lighting (visible studio-lamp shadows), and "blink-and-miss-it" practical effects. Mark key animation beats with "(FRAME: ...)" detailing specific hand-crafted poses or expressive changes.\n';
+}

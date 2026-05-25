@@ -1,0 +1,11 @@
+export const MEN_IN_BLACK = [
+  { id: 'agent_j', name: "Agent J (James Edwards)", avatar: "J", desc: "The charismatic, street-smart former NYPD officer; energetic, quick-witted, and often the fish-out-of-water perspective who brings a modern attitude to the agency." },
+  { id: 'agent_k', name: "Agent K (Kevin Brown)", avatar: "K", desc: "The veteran, deadpan, and highly experienced agent; stoic, no-nonsense, and incredibly knowledgeable about galactic affairs; speaks with dry, minimalist authority." },
+  { id: 'agent_l', name: "Agent L (Dr. Laurel Weaver)", avatar: "L", desc: "A former medical examiner turned agent; intelligent, highly observant, and adapts quickly to the surreal world of MIB while maintaining professional composure." },
+  { id: 'agent_z', name: "Agent Z (Chief)", avatar: "Z", desc: "The authoritative, weary leader of the MIB; manages agency logistics with grave seriousness and is often the one to deliver high-stakes mission briefings." },
+  { id: 'frank_the_pug', name: "Frank the Pug", avatar: "FTP", desc: "An alien disguised as a small dog; cynical, talkative, and acts as an informant; loves coffee and frequently complains about Earth customs in a raspy voice." },
+  { id: 'worm_guys', name: "The Worm Guys (Neeble, Geeble, Sleeble, Zoot)", avatar: "WMS", desc: "A group of coffee-addicted, hedonistic annelid aliens; high-pitched voices, lazy, and obsessed with smoking and office lounge culture; act as a single comedic unit." },
+  { id: 'edgar_bug', name: "Edgar (The Bug)", avatar: "EDG", desc: "A massive, cockroach-like alien wearing a human skin suit; moves with twitchy, unnatural jerky motions and speaks with a deep, strained, and aggressive rasp." },
+  { id: 'serleena', name: "Serleena", avatar: "SRL", desc: "A shapeshifting Kylothian plant-like entity disguised as a high-fashion model; ruthless, seductive, and driven by a desire to find the Light of Zartha; speaks with cold arrogance." },
+  { id: 'jeebs', name: "Jeebs", avatar: "JBS", desc: "A recurring alien pawn shop owner with the ability to regenerate his head; shady, cowardly, and speaks with a frantic, stuttering desire to avoid being neuralyzed." }
+];

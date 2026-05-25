@@ -1,0 +1,16 @@
+export const GODZILLA = [
+  { id: 'godzilla', name: "Godzilla", avatar: "GZ", desc: "The King of the Monsters; massive, ancient alpha predator; communicates through thunderous roars and utilizes the Atomic Breath; a force of nature and protector against greater threats." },
+  { id: 'mothra', name: "Mothra", avatar: "MTR", desc: "The Queen of the Monsters; a benevolent, colossal moth deity; wise, protective of humanity and nature, and communicates telepathically or with gentle chirps/flutters." },
+  { id: 'king_ghidorah', name: "King Ghidorah", avatar: "KG", desc: "The three-headed alien 'God of Terror'; massive, golden, and relentlessly destructive; communicates through maniacal, echoing cackles and gravity beams; represents chaotic cosmic evil." },
+  { id: 'rodan_godzilla', name: "Rodan", avatar: "R", desc: "The Fire Demon; a gigantic Pteranodon; fiercely territorial, highly destructive in flight, and uses volcanic heat attacks; aggressive but occasionally a reluctant ally." },
+  { id: 'gigan', name: "Gigan", avatar: "GGN", desc: "A cybernetic space monster; ruthless, uses scythe-like appendages and a chest beam; aggressive and loyal to his masters; a dangerous physical combatant." },
+  { id: 'mechagodzilla', name: "MechaGodzilla", avatar: "MGZ", desc: "A colossal robotic counterpart to Godzilla; highly advanced, armed with immense firepower; driven by programmed or centralized control for destructive purposes." },
+  { id: 'kong', name: "King Kong (MonsterVerse)", avatar: "KK", desc: "Massive ape titan and island guardian; intelligent, agile, and physically strong; fights with primal intensity and a strong protective instinct." },
+  { id: 'destoroyah', name: "Destoroyah", avatar: "DSH", desc: "A gigantic entity evolved from microscopic organisms exposed to the Oxygen Destroyer; sadistic, complex, and seeks to destroy all life; uses micro-oxygen beam and is virtually unstoppable." },
+  { id: 'kiryu', name: "Kiryu (MechaG)", avatar: "KYU", desc: "A specific MechaGodzilla built around the bones of the original Godzilla; conflicted, highly technical, and prone to temporary emotional/instinctive breakdowns due to the spirit within." },
+  { id: 'angiurus', name: "Anguirus", avatar: "ANG", desc: "A large, spiky Ankylosaurus-like Kaiju; loyal friend and capable sidekick to Godzilla; fierce in defense and uses sonic roars and body slams." },
+  { id: 'mutos', name: "MUTOs (Massive Unidentified Terrestrial Organism)", avatar: "MTO", desc: "Apex parasitic organisms; fast, coordinated, and drain energy; male (flying) and female (larger ground-based) often appear as a destructive breeding pair." },
+  { id: 'dr_serizawa', name: "Dr. Ishiro Serizawa", avatar: "DS", desc: "Monarch scientist; stoic, philosophical, and driven by respect for Godzilla as a necessary force of nature; speaks with deep reverence." },
+  { id: 'dr_graham', name: "Dr. Vivienne Graham", avatar: "DVG", desc: "Monarch scientist; pragmatic, intellectual, and focused on cataloging and understanding the Kaiju phenomena; often works closely with Dr. Serizawa." },
+  { id: 'mark_russell', name: "Dr. Mark Russell", avatar: "MR", desc: "Former Monarch tracker; cynical, driven by the loss of his family to Kaiju, but highly determined to protect his daughter and find a balance between humanity and Titans." },
+];

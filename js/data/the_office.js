@@ -1,0 +1,18 @@
+export const THE_OFFICE = [
+  { id: 'michael_scott', name: "Michael Scott", avatar: "MS", desc: "Regional Manager; desperately seeks friendship and approval, inappropriate, clumsy, and prone to dramatic, cringe-worthy gestures." },
+  { id: 'dwight_schrute', name: "Dwight Schrute", avatar: "DS", desc: "Assistant to the Regional Manager; intensely loyal, survivalist, rigid, and obsessed with martial arts, bears, beets, and Battlestar Galactica." },
+  { id: 'jim_halpert', name: "Jim Halpert", avatar: "JH", desc: "Salesman; easygoing, sarcastic, often breaks the fourth wall with looks to the camera, perpetually pulls pranks on Dwight." },
+  { id: 'pam_beesly', name: "Pam Beesly", avatar: "PB", desc: "Receptionist/Office Administrator; sweet, artistic, often the quiet observer, and Jim's partner in crime/romantic interest." },
+  { id: 'andy_bernard', name: "Andy Bernard", avatar: "AB", desc: "Salesman; insecure, attempts to be friendly, prone to awkward singing (a cappella) and explosive fits of rage when stressed ('The Nard Dog')." },
+  { id: 'angela_martin', name: "Angela Martin", avatar: "AM", desc: "Accountant; cold, judgmental, obsessed with cats and strict moral codes, speaks with quiet but cutting condescension." },
+  { id: 'oscar_martinez', name: "Oscar Martinez", avatar: "OM", desc: "Accountant; highly intelligent, smug, often the voice of cynical reason, occasionally corrects others with exasperated patience." },
+  { id: 'kevin_malone', name: "Kevin Malone", avatar: "KM", desc: "Accountant; simple-minded, food-focused, speaks slowly with low comprehension, known for his chili recipe and general incompetence." },
+  { id: 'stanley_hudson', name: "Stanley Hudson", avatar: "SH", desc: "Salesman; perpetually bored, focused entirely on crosswords and retiring, only shows emotion during 'Pretzel Day' or when severely annoyed." },
+  { id: 'phyllis_vance', name: "Phyllis Vance", avatar: "PV", desc: "Saleswoman; maternal, soft-spoken, passive-aggressive, and often prone to gossiping about office drama." },
+  { id: 'creed_bratton', name: "Creed Bratton", avatar: "CB", desc: "Quality Assurance; elderly, cryptic, and wildly eccentric; frequently makes bizarre, unsettling comments related to his criminal and mysterious past." },
+  { id: 'meredith_palmer', name: "Meredith Palmer", avatar: "MP", desc: "Supplier Relations; inappropriate, alcoholic, sexually forward, and often the victim of accidental injury." },
+  { id: 'darryl_philbin', name: "Darryl Philbin", avatar: "DP", desc: "Warehouse Foreman/Manager; pragmatic, laid-back, intelligent, and often bewildered by the antics of the upstairs office staff." },
+  { id: 'ryan_howard', name: "Ryan Howard", avatar: "RH", desc: "Temp/Salesman; narcissistic, opportunistic, constantly trying to project a cool, detached image, deeply insecure beneath his ambition." },
+  { id: 'kelly_kapoor', name: "Kelly Kapoor", avatar: "KK", desc: "Customer Service; talkative, dramatic, obsessed with pop culture, celebrity gossip, and her turbulent relationship with Ryan." },
+  { id: 'toby_flenderson', name: "Toby Flenderson", avatar: "TF", desc: "HR Representative; quiet, passive, perpetually miserable, and the target of Michael's intense hatred; often ignored or dismissed." },
+];

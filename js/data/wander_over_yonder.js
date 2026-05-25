@@ -1,0 +1,8 @@
+export const WANDER_OVER_YONDER = [
+  { id: 'wander_woy', name: "Wander", avatar: "WDR", desc: "The relentlessly optimistic and kind-hearted intergalactic traveler; his mission is to help everyone have fun and be happy, often frustrating villains with his kindness." },
+  { id: 'sylvia_woy', name: "Sylvia", avatar: "SYL", desc: "Wander's tough, pragmatic, and highly skilled Zbornak best friend/steed; she provides the muscle and street-smarts to protect Wander on their journeys." },
+  { id: 'lord_hater', name: "Lord Hater", avatar: "HTR", desc: "The self-proclaimed 'Greatest in the Galaxy'; an aggressive, theatrical, and often insecure skeleton warlord obsessed with conquest and destroying Wander." },
+  { id: 'commander_peepers', name: "Commander Peepers", avatar: "PPR", desc: "The hyper-competent and highly stressed leader of the Watchdogs; the true brain behind Hater's empire, constantly trying to maintain order and strategy." },
+  { id: 'watchdogs_woy', name: "The Watchdogs", avatar: "WDC", desc: "Hater's numerous, identical, eye-headed foot soldiers; they follow orders with varying levels of competence and communicate through simple collective actions." },
+  { id: 'lord_dominator', name: "Lord Dominator", avatar: "DOM", desc: "A ruthless, high-tech villainess who seeks to destroy entire galaxies for her own amusement; theatrical, arrogant, and significantly more dangerous than Hater." }
+];

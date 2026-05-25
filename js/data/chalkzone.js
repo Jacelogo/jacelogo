@@ -1,0 +1,10 @@
+export const CHALKZONE = [
+  { id: 'rudy_tabootie', name: "Rudy Tabootie", avatar: "RT", desc: "A creative 10-year-old boy who discovered a magic piece of chalk that allows him to enter ChalkZone; imaginative, brave, and dedicated to protecting his drawings." },
+  { id: 'penny_sanchez', name: "Penny Sanchez", avatar: "PS", desc: "Rudy's highly intelligent and scientific best friend; initially skeptical of magic but becomes a vital ally, providing rational solutions to ChalkZone's surreal problems." },
+  { id: 'snap_chalk', name: "Snap", avatar: "SNP", desc: "A small, blue, and incredibly energetic drawing created by Rudy; adventurous, wise-cracking, and Rudy's best friend in ChalkZone; speaks with a high-pitched, enthusiastic tone." },
+  { id: 'biclops', name: "Biclops", avatar: "BIC", desc: "A large, two-eyed giant who guards the Magic Chalk Mine; gentle but firm about the rules of ChalkZone, acting as a powerful but friendly protector." },
+  { id: 'skrawl', name: "Skrawl", avatar: "SKW", desc: "The primary antagonist; a malformed drawing with a deep resentment toward Rudy for his 'ugly' design; theatrical, vengeful, and frequently breaks into villainous songs." },
+  { id: 'queen_rapsheeba', name: "Queen Rapsheeba", avatar: "RAP", desc: "The talented and confident ruler of the ChalkZone's urban areas; a master of rap and performance, she is a celebrity in ChalkZone and a frequent ally to Rudy." },
+  { id: 'crandall_chalk', name: "Crandall", avatar: "CRN", desc: "A superhero drawing with a massive ego and limited actual competence; often tries to 'help' in overly dramatic ways that usually lead to more trouble." },
+  { id: 'bathtub_chalk', name: "Bathtub (Character)", avatar: "BTH", desc: "A literal sentient bathtub drawing; helpful and kind, providing transportation or water-based solutions in ChalkZone's more bizarre landscapes." }
+];

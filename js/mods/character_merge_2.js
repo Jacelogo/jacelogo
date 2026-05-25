@@ -1,0 +1,4 @@
+export function characterMerge2Text(){
+  return 'Character Merge 2 directive (STRONG): At a chosen mid-episode beat, fuse 3 or 4 selected characters into a single, complex hybrid persona. The merger must combine traits (personality, abilities, speech patterns, visual features) from ALL contributing characters. Describe the trigger, extreme visual/aural effects, and the psychological state of the resulting entity. Provide 4 labeled merge beats (e.g., "(MERGE-3-4: ...)") showing escalation from psychological breakdown due to conflicting traits to eventual stabilization, and explicitly detail the hybrid’s new name, combined purpose, and powers derived from the merger. Include advanced staging notes for representing this complex fusion (multi-voice overlapping dialogue, visual glitching, sudden shifts in mannerisms) and ensure the dissolution of the hybrid serves as a major plot point.\n';
+}
+

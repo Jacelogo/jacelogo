@@ -1,0 +1,3 @@
+export function rpgMechanicsText(){
+  return 'RPG Mechanics directive (STRONG): The world functions like a role-playing game. Characters are aware of their levels, HP, mana, and equipment. Include 3-5 labeled game beats (e.g., "(STATS: ...)", "(LEVEL-UP: ...)", "(LOOT: ...)") where UI-like information is announced or visible. Dialogue must include gaming jargon ("aggro", "buffs", "farming XP") and characters should make tactical decisions based on visible "health bars" or "turn-based" logic. Provide staging for visual floating numbers or inventory screens and require 8-bit sound cues.\n';
+}

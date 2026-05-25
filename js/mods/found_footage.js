@@ -1,0 +1,3 @@
+export function foundFootageText(){
+  return 'Found Footage directive (STRONG): The script must be written as a series of clips from recovered recording devices (handheld cameras, security feeds, body cams)—label 3–5 camera beats (e.g., "(CAM: shaky pan)", "(CAM: lens crack)", "(CAM: low battery flicker)"), specify exact audio imperfections like wind buffeting, heavy breathing, or electronic interference, and provide staging notes for low-budget immersion such as limited field of view and drop-frame glitches. Mark key immersion beats with "(FOUND FOOTAGE: ...)" and ensure the "camera operator" is occasionally acknowledged through breathing or voice.\n';
+}

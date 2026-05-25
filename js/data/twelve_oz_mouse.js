@@ -1,0 +1,17 @@
+export const TWELVE_OZ_MOUSE = [
+  { id: 'fitz_mouse', name: "Mouse Fitzgerald (Fitz)", avatar: "FTZ", desc: "A green, alcoholic mouse with amnesia; cynical, often confused, and prone to sudden acts of violence or bizarre non-sequiturs." },
+  { id: 'skillet_mouse', name: "Skillet", avatar: "SKL", desc: "Fitz's chinchilla-like companion who communicates through drum solos and frantic screeches; hyper-active and surprisingly capable in a fight." },
+  { id: 'shark_mouse', name: "Shark", avatar: "SHK", desc: "A ruthless, suit-wearing shark businessman; manipulative, mysterious, and speaks with a deep, intimidating voice while orchestrating complex conspiracies." },
+  { id: 'rectangular_eye', name: "Rectangular Business Eye", avatar: "RBE", desc: "An enigmatic entity resembling a rectangular eye in a suit; communicates with cold, corporate logic and is a key figure in the town's surreal power structure." },
+  { id: 'roostre', name: "Roostre", avatar: "RST", desc: "A one-armed, guitar-playing rooster who lives in a shack; offers cryptic advice and lore to Fitz, speaking with a weathered, Southern-inflected tone." },
+  { id: 'golden_joe', name: "Golden Joe", avatar: "GJ", desc: "A hyper-active, golden-colored entity who speaks in rapid-fire, high-pitched rap and can teleport; boastful, annoying, and often appears at the worst moments." },
+  { id: 'produce_guy', name: "Produce Guy", avatar: "PG", desc: "The owner of the local grocery store; often the victim of Fitz's antics, speaks with a tired, ordinary voice amidst the surrounding madness." },
+  { id: 'sheriff_mouse', name: "The Sheriff", avatar: "SHF", desc: "The incompetent, corrupt, and frequently intoxicated town sheriff; prone to nonsensical power trips and usually seen with a beer or a bribe." },
+  { id: 'reginald_mouse', name: "Reginald", avatar: "REG", desc: "A wealthy, beer-swilling mouse with a high-pitched, squeaky voice; despite his appearance, he holds significant financial power and is often found in the middle of odd social situations." },
+  { id: 'rhoda_mouse', name: "Rhoda", avatar: "RHO", desc: "The world-weary and cynical bartender; she has seen everything and is completely unimpressed by the town's constant surreal catastrophes." },
+  { id: 'peanut_mouse', name: "Peanut", avatar: "PNT", desc: "A green-hatted man who works various odd jobs; high-strung, compliant, and often used as a pawn or a messenger by the Shark or the Eyes." },
+  { id: 'spider_mouse', name: "The Spider", avatar: "SPD", desc: "A literal spider with a human face and a creepy, soft-spoken voice; he offers cryptic advice and seems to know more than he lets on about the town's secrets." },
+  { id: 'eye_mouse', name: "The Eye", avatar: "EYE", desc: "The circular counterpart to Rectangular Business Eye; a giant eye in a suit that communicates with cold, corporate authority and tactical logic." },
+  { id: 'pronto_mouse', name: "Pronto", avatar: "PRN", desc: "A character with a clock for a head who is obsessed with punctuality and schedules; speaks in rapid-fire bursts of data and logistical reminders." },
+  { id: 'the_new_guy', name: "The New Guy", avatar: "TNG", desc: "A massive, shadowy figure with a square head and glowing eyes; a silent and imposing enforcer of the town's mysterious higher-ups." }
+];

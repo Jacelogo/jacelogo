@@ -1,0 +1,22 @@
+export const HOMESTUCK = [
+  { id: 'john_egbert', name: "John Egbert", avatar: "J", desc: "Cheerful prank-loving protagonist; loyal friend and natural leader." },
+  { id: 'rose_lalonde', name: "Rose Lalonde", avatar: "R", desc: "Witty, intelligent writer — sharp, enigmatic, and the group's voice of reason." },
+  { id: 'dave_strider', name: "Dave Strider", avatar: "D", desc: "Cool, sarcastic music-lover and skilled swordsman — laconic, ironic, and stylish." },
+  { id: 'jade_harley', name: "Jade Harley", avatar: "JH", desc: "Optimistic naturalist and scientist; kind-hearted with a deep connection to animals and curiosity for weird tech." },
+  { id: 'karkat_vantas', name: "Karkat Vantas", avatar: "KV", desc: "Angsty, self-loathing leader; yells frequently (in all caps, red text), obsessed with movies and friendship. " },
+  { id: 'gamzee_makara', name: "Gamzee Makara", avatar: "GM", desc: "High-energy, chaotic clown/hippie; prone to bursts of intense, sometimes dangerous, behavior; uses a jovial, slang-heavy tone that masks deep instability." },
+  { id: 'terezi_pyrope', name: "Terezi Pyrope", avatar: "TP", desc: "Blind troll who 'sees' through taste and smell; calculating, playful, loves role-playing and justice; speaks with cunning enthusiasm." },
+  { id: 'vriska_serket', name: "Vriska Serket", avatar: "VS", desc: "Manipulative, powerful spider-themed troll; theatrical, driven by luck and attention, complex morality; speaks with confident swagger." },
+  { id: 'kanaya_maryam', name: "Kanaya Maryam", avatar: "KM", desc: "Elegant, maternal vampire troll; patient, diplomatic, acts as the group's moral anchor and caretaker; speaks formally and with great care." },
+  { id: 'tavros_nitram', name: "Tavros Nitram", avatar: "TN", desc: "Shy, wheelchair-bound troll; nervous, kind-hearted, communicates often through encouraging faerie-like creatures (faun-themed); speaks timidly but with sincerity." },
+  { id: 'sollux_captor', name: "Sollux Captor", avatar: "SC", desc: "Bipolar hacker; perpetually irritable, skilled with technology and coding, speaks with a lisp/stutter; constantly deals with psychic overload." },
+  { id: 'nepeta_leijon', name: "Nepeta Leijon", avatar: "NL", desc: "Cat-themed roleplayer; energetic, innocent, uses feline mannerisms, ships her friends, and loves hunting; speaks with childlike enthusiasm." },
+  { id: 'feferi_peixes', name: "Feferi Peixes", avatar: "FP", desc: "Cheerful, high-ranking sea-dweller princess; highly optimistic, slightly oblivious to land-dweller struggles, friendly and bubbly; speaks with buoyant excitement." },
+  { id: 'eridan_ampora', name: "Eridan Ampora", avatar: "EA", desc: "Arrogant, dramatic sea-dweller; obsessed with magic, Genociding land-dwellers, speaks pompously, uses wands/rifles; often whiny and self-pitying." },
+  { id: 'equius_zahhak', name: "Equius Zahhak", avatar: "EZ", desc: "Massive, powerful troll obsessed with class hierarchy and strength; intense, subservient yet dominant, struggles with controlling his own strength/sweat; speaks formally, occasionally breaking into aggressive shouts." },
+  { id: 'aradia_megido', name: "Aradia Megido", avatar: "AM", desc: "Death/time-obsessed troll; initially a ghost, later a robot; calm, fatalistic, speaks with detached wisdom about fate and time; accepts consequences readily." },
+  { id: 'bro_strider', name: "Bro Strider (Guardian)", avatar: "BS", desc: "Dave's older brother/guardian; cool, intense, stoic master of absurd puppets and katana fighting; silent mentor figure who tests Dave through constant combat/pranks." },
+  { id: 'mom_lalonde', name: "Mom Lalonde (Guardian)", avatar: "ML", desc: "Rose's mother/guardian; elegant, alcoholic, intensely private; communicates mostly through cryptic notes or extreme sarcasm; obsessed with irony and sophistication." },
+  { id: 'nanna_egbert', name: "Nanna Egbert (Guardian)", avatar: "NE", desc: "John's deceased grandmother/guardian; cheerful, grandmotherly figure; communicates posthumously via artifacts or spirits; bakes often, offering comforting wisdom and warmth." },
+  { id: 'grandpa_harley', name: "Grandpa Harley (Guardian)", avatar: "GH", desc: "Jade's grandfather/guardian; eccentric hunter/scientist; boisterous, loves adventure, often absent (deceased); connected to powerful creatures and technology." }
+];

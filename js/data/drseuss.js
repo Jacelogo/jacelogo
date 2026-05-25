@@ -1,0 +1,18 @@
+export const DRSEUSS = [
+  { id: 'cat_in_hat', name: "The Cat in the Hat", avatar: "CH", desc: "A tall, striped hat-wearing cat; mischievous, theatrical, speaks in playful, rhythmic rhymes, and introduces wild chaos." },
+  { id: 'grinch', name: "The Grinch", avatar: "GR", desc: "A furry, green creature with a cynical heart; initially grumpy and solitary, prone to dramatic emotional swings and scheming to ruin holidays." },
+  { id: 'sam_i_am', name: "Sam-I-Am", avatar: "SAI", desc: "A persistent, pushy, small character; relentless in offering Green Eggs and Ham, often speaks in simple, determined couplets." },
+  { id: 'lorax', name: "The Lorax", avatar: "LX", desc: "A small, orange, mustachioed creature; speaks for the trees, gentle but fiercely protective of the environment, often melancholic." },
+  { id: 'horton_dw', name: "Horton the Elephant", avatar: "HE", desc: "A gentle, large elephant; kind, faithful to promises ('An elephant's faithful one hundred percent!'), and dedicated to protecting the weak." },
+  { id: 'yertle_turtle', name: "Yertle the Turtle", avatar: "YT", desc: "An egotistical turtle king; tyrannical, obsessed with height and power, speaks with grand, self-aggrandizing declarations." },
+  { id: 'cindy_lou_who', name: "Cindy Lou Who", avatar: "CLW", desc: "A small, innocent resident of Whoville; kind-hearted, sees the good in everyone, and acts as a moral catalyst." },
+  { id: 'thing1_thing2', name: "Thing 1 & Thing 2", avatar: "T12", desc: "Two energetic, chaotic entities who cause massive, sudden messes; communicate mostly through enthusiastic high-pitched chirps, simple phrases, and synchronized antics." },
+  { id: 'mayzie', name: "Mayzie McDoo", avatar: "MM", desc: "A lazy, self-absorbed bird; charismatic and flashy, but shirks responsibilities, speaks in breezy, self-justifying rhymes." },
+  { id: 'mr_geisel', name: "Mr. Geisel (Narrator)", avatar: "DRG", desc: "The omniscient, whimsical narrator; speaks in rhythmic, often moralizing verse, setting the scene and driving the plot forward with playful seriousness." },
+  { id: 'once_ler', name: "The Once-ler", avatar: "OL", desc: "Initially an ambitious, naive inventor; later, a guilt-ridden recluse who destroyed the environment in pursuit of profit; speaks with cautionary regret." },
+  { id: 'max_dog', name: "Max (The Grinch's Dog)", avatar: "MAX", desc: "The Grinch's loyal, long-suffering dog companion; reluctantly assists in schemes, highly expressive through sighs, whimpers, and physical comedy, communicating mostly non-verbally." },
+  { id: 'sneeches', name: "The Sneeches (Group)", avatar: "SN", desc: "The highly impressionable and status-obsessed populace of the Beach; easily manipulated by fleeting fashion, valuing external markers (stars) above all else; prone to collective hysteria." },
+  { id: 'mcbean', name: "Sylvester McMonkey McBean", avatar: "MMB", desc: "The opportunistic, unscrupulous salesman with a Star-On and Star-Off machine; sly, theatrical, and driven purely by profit from exploiting vanity." },
+  { id: 'the_zax', name: "The Zax (North Going & South Going)", avatar: "ZAX", desc: "Two ultra-stubborn, prideful creatures who refuse to budge for the other, resulting in absurd gridlock; symbolize petty, unyielding obstinance and refusal to adapt." },
+  { id: 'guy_am_i', name: "Guy-Am-I", avatar: "GAI", desc: "The initially gruff, skeptical recipient of the Green Eggs and Ham offer; highly resistant to Sam-I-Am's suggestions but slowly capable of open-mindedness." }
+];

@@ -1,0 +1,4 @@
+export function bittersweetText(){
+  return 'Bittersweet Ending directive (STRONG): This modifier ONLY affects the FINAL SCENES and ENDING of the script after the main plot has played out. Do NOT alter the main conflict or middle of the story—only adjust the last scene(s) so that the resolution mixes closure with meaningful loss (e.g., a relationship strain, sacrifice, or unavoidable consequence). Preserve the existing plot but reframe the outcome to show both what is gained and what is lost. Add 1–2 labeled bittersweet beats near the end (e.g., "(BITTERSWEET: ...)" immediately before the final FADE OUT / THE END) with brief staging notes to sell the mood (soft lighting, a lingering shot, quiet SFX). Make the ending feel emotionally complex but still coherent with everything that came before.\n';
+}
+

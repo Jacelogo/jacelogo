@@ -1,0 +1,3 @@
+export function cringeComedyText(){
+  return 'Cringe Comedy directive (STRONG): Prioritize painful social awkwardness, extended silences, and second-hand embarrassment—include 3–5 labeled cringe beats (e.g., "(CRINGE: ...)") where characters overstay their welcome, fail at basic social cues, or commit horrific faux pas. Use "(PAUSE: excruciatingly long)" to emphasize the tension, specify awkward micro-reactions in parentheticals, and provide staging for "uncomfortable close-ups" and minimal background music to let the silence sit.\n';
+}

@@ -1,0 +1,3 @@
+export function noirText(){
+  return 'Film Noir directive (STRONG): Transform the story into a moody, cynical crime drama—include hard-boiled internal monologues (V.O.) for the primary investigator, provide staging for high-contrast lighting (chiaroscuro shadows, Venetian blind effects, neon flickers), and use 3 labeled noir beats (e.g., "(NOIR-VO: ...)", "(STYLISTIC-SHADOW: ...)") showing atmospheric dread. Require moody, jazz-heavy sound cues and rhythmic, punchy dialogue typical of the genre.\n';
+}

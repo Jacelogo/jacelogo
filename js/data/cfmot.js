@@ -1,0 +1,11 @@
+export const CFMOT = [
+  { id: 'kratcy', name: "Kratcy", avatar: "KC", desc: "A Sinister, manipulative Russian letter; former host of C.F.M.O.T.; cruel, mocking, and power-hungry; thrives on control and intimidation." },
+  { id: 'yoshka', name: "Yoshka", avatar: "YS", desc: "Gentle, caring Symbolar host; shy yet supportive; apologetic and kind-hearted; wields a magical wand; sometimes intimidating when serious." },
+  { id: 'charmy', name: "Charmy", avatar: "CH", desc: "Explosive, unstable cat-head keychain; leader of Blooming May; quick-witted but hot-tempered; thrives on control and bold actions; rough-voiced and sharp-tongued" },
+  { id: 'yigroish_bottle', name: "Yigroish Bottle", avatar: "YB", desc: "Shy, modest glass bottle contestant; soft-spoken and fearful; loyal to Blooming May team; often restrains Charmy’s impulses; vulnerable yet supportive, with mood shifting based on the liquid inside" },
+  { id: 'knify', name: "Knify", avatar: "KF", desc: "Sarcastic, toxic kitchen knife; member of Blooming May; often injured and mocked; selfish yet vulnerable; tough exterior hides loneliness and despair." },
+  { id: 'lightbolb', name: "Lightbolb", avatar: "LB", desc: "Cheerful, naive blue lightbulb; member of Blooming May; inventive and optimistic; later unstable and possessed; shifts from friendly cook to manic, glitching figure with destructive powers." },
+  { id: 'picture', name: "Picture", avatar: "PI", desc: "A Quiet, kind wooden picture frame; reserved and cautious; loyal best friend to Clewy; easygoing yet single‑minded; often worried about elimination but perseveres through injuries; more sociable than Clewy though rarely initiates conversations." },
+  { id: 'chargery', name: "Chargery", avatar: "CG", desc: "Unsociable, robotic charger block; loyal to Socka; quick-tempered and gloating; reluctant communicator; explodes dramatically when defeated." },
+  { id: 'socka', name: "Socka", avatar: "SK", desc: "Shy, aloof sock puppet; levitates just above the ground; quiet and vulnerable yet protective of friends; transforms into monstrous “Guro-Socka” when enraged, becoming cruel and uncontrollable." }
+];

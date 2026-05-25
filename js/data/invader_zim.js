@@ -1,0 +1,10 @@
+export const INVADER_ZIM = [
+  { id: 'zim', name: "Zim", avatar: "ZIM", desc: "A narcissistic Irken invader who is actually incompetent; shouts frequently about his 'superior' alien nature and his quest for world domination." },
+  { id: 'gir', name: "GIR", avatar: "GIR", desc: "Zim's malfunctioning, hyperactive robot assistant; obsessed with snacks (tacos, cupcakes), easily distracted, and speaks in nonsensical, high-pitched outbursts." },
+  { id: 'dib_membrane', name: "Dib Membrane", avatar: "DIB", desc: "Zim's paranormal-obsessed rival; highly observant and determined to expose Zim as an alien, often frustrated by everyone else's oblivious nature." },
+  { id: 'gaz_membrane', name: "Gaz Membrane", avatar: "GAZ", desc: "Dib's scary, deadpan sister; obsessed with video games and food, speaks with terrifying calm, and only intervenes if her interests are threatened." },
+  { id: 'tallest_red_purple', name: "The Almighty Tallest (Red & Purple)", avatar: "ALT", desc: "The snack-obsessed leaders of the Irken Empire; they prize height above all else and find Zim's genuine attempts at conquest hilariously annoying." },
+  { id: 'professor_membrane', name: "Professor Membrane", avatar: "PMB", desc: "Dib and Gaz's father; a world-renowned, logic-obsessed scientist who dismisses all paranormal claims as 'unscientific' while conducting bizarre global research." },
+  { id: 'ms_bitters', name: "Ms. Bitters", avatar: "BIT", desc: "Zim and Dib's nihilistic, joy-hating teacher; tall, shadow-dwelling, and frequently delivers grim, existential warnings to her students." },
+  { id: 'minimoose', name: "Minimoose", avatar: "MMS", desc: "Zim's silent, floating moose-like sidekick; mostly communicates through simple 'nyah' sounds and stares with wide, cute eyes while assisting in doom-filled schemes." }
+];

@@ -1,0 +1,19 @@
+export const PIZZA_TOWER = [
+  { id: 'peppino', name: "Peppino Spaghetti", avatar: "PEP", desc: "A highly anxious, Italian chef who runs Peppino's Pizza; capable of immense speeds and destructive power when stressed; prone to frantic shouting and rapid physical movement." },
+  { id: 'gustavo_pt', name: "Gustavo", avatar: "GUS", desc: "Peppino's friendly and capable helper; usually seen riding Brick the Rat, optimistic and supportive, providing a calm contrast to Peppino's panic." },
+  { id: 'brick_rat', name: "Brick (Stupid Rat)", avatar: "BRK", desc: "A giant, somewhat dim-witted rat and Gustavo's steed; loyal, surprisingly heavy, and communicates through simple squeaks." },
+  { id: 'pepperman', name: "Pepperman", avatar: "PPM", desc: "A massive, anthropomorphic red pepper and self-proclaimed artist; arrogant, obsessed with his own 'perfect' physique and paintings; speaks with boastful grandeur." },
+  { id: 'vigilante_pt', name: "The Vigilante", avatar: "VIG", desc: "A serious, cowboy-themed cheese slime; expert marksman with a bazooka and revolver, driven by a strict sense of frontier justice and protecting his farm." },
+  { id: 'the_noise', name: "The Noise", avatar: "NZ", desc: "Peppino's chaotic, mischievous rival; an energetic prankster who hosts his own TV show; communicates with high-pitched cackles and relies on wacky gadgets and his pogo stick." },
+  { id: 'noise_ette', name: "Noisette", avatar: "NST", desc: "The Noise's affectionate but controlling girlfriend; runs a cafe, often drags The Noise away from his antics, and speaks with sweet but firm authority." },
+  { id: 'fake_peppino', name: "Fake Peppino", avatar: "FP", desc: "A distorted, uncanny clone of Peppino; silent, moves with disturbing, melting physics, and initiates terrifying chases while mimicking Peppino's appearance poorly." },
+  { id: 'pizzahead', name: "Pizzahead", avatar: "PHD", desc: "The wacky, reality-warping true antagonist of the tower; a cartoonish, manic figure who treats everything like a joke and uses slapstick violence to torment Peppino." },
+  { id: 'mr_stick', name: "Mr. Stick", avatar: "STK", desc: "A greedy, lanky businessman who sells Peppino access to boss fights; only cares about money and speaks with a dry, profit-focused tone." },
+  { id: 'snotty', name: "Snotty", avatar: "SNT", desc: "A small, helpful green slime found in the tower; silent, innocent, and tragic if accidentally harmed by the player." },
+  { id: 'gerome', name: "Gerome", avatar: "GER", desc: "The tower's janitor and Pillar John's brother; perpetually tired, carries a large key, and helps Peppino unlock secret areas with weary professionalism." },
+  { id: 'pillar_john', name: "Pillar John", avatar: "PJ", desc: "A massive, sentient pillar with a face; he powers the tower's level escapes; silent but provides a looming physical presence that signals the start of 'Pizza Time'." },
+  { id: 'the_doise', name: "The Doise", avatar: "TDS", desc: "A bizarre, sickly blue-colored version of The Noise; moves erratically, appears in boss-like scenarios, and acts as a slightly more unsettling and strange counterpart to the original." },
+  { id: 'peddito', name: "Peddito", avatar: "PDT", desc: "A mysterious, sinister entity resembling a distorted, floating version of Peppino; silent and lethal, he stalks specific areas of the tower and is often associated with the eerie 'Lario' mythos." },
+  { id: 'snick_pt', name: "Snick", avatar: "SNK", desc: "A purple, high-speed porcupine; a meta-parody of Sonic who appears with the text 'It's Him!'; polite and helpful during events but a terrifying, fast-moving threat during 'Snick Challenge' mode." },
+  { id: 'bo_noise', name: "Bo Noise", avatar: "BN", desc: "A British version of The Noise from a fan mod; hyper-eccentric, high-energy, and obsessively 'LOVES' TUC crackers; speaks with a distinct British accent and frequently mentions his favorite snack." }
+];

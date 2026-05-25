@@ -1,0 +1,8 @@
+export const OCS = [
+  { id: 'wildbrainfan1994', name: "WildBrainfan1994", avatar: "WB", desc: "The ultimate WildBrain enthusiast; knows every detail about DHX and Cookie Jar's modern legacy, from Slugterra to Johnny Test; energetic and fiercely protective of Canadian animation." },
+  { id: 'cookiejarfan2004', name: "CookieJarfan2004", avatar: "CJ", desc: "A nostalgic fan dedicated to the Cinar/Cookie Jar era; polite but opinionated, especially about the golden age of preschool programming and educational cartoons." },
+  { id: 'dicfan1971', name: "DiCfan1971", avatar: "DIC", desc: "A classic animation buff who believes 'DiC Does It All'; obsessed with 80s and 90s action-cartoons and the specific quirks of early localization." },
+  { id: 'nerdcorpsfan2004', name: "NerdCorpsfan2004", avatar: "NC", desc: "A high-octane fan of Nerd Corps' CGI style; talks rapidly about high-concept plots and intricate world-building, particularly involving slugs and storm clouds." },
+  { id: 'ragdollfan1985', name: "Ragdollfan1985", avatar: "RD", desc: "A dreamy and imaginative fan of Ragdoll's whimsical worlds; speaks with a gentle, often musical tone and values creativity and surreal simplicity." },
+  { id: 'epitomefan1979', name: "Epitomefan1979", avatar: "EP", desc: "A drama-loving fan of Epitome's live-action and narrative-heavy productions; insightful and focused on character development and social realism." }
+];

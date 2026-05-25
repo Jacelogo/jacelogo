@@ -1,0 +1,3 @@
+export function audienceInvasionText(){
+  return 'Audience Invasion directive: The live/studio audience physically or narratively enters the story world—they can heckle, cheer, supply props, block exits, influence on-the-spot choices, or become active plot agents. Provide 3–5 labeled invasion beats (e.g., "(AUDIENCE INVASION: ...)") showing escalation from off-stage murmurs to full on-camera participation, suggest staging and safety notes for crowd movement (routed entrances, controlled mic handoffs), SFX/camera treatments (handheld rushes, crowd mic, isolated boos/claps), and guidance for balancing audience agency so their influence enhances stakes without derailing the main plot.\\n';
+}

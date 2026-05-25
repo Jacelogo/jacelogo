@@ -1,0 +1,13 @@
+export const HORRID_HENRY = [
+  { id: 'henry_horrid', name: "Horrid Henry", avatar: "HEN", desc: "The titular anti-hero; a mischievous, rebellious boy who hates school, authority, and his 'perfect' brother; loves snacks, TV, and playing pranks. Catchphrase: 'Nooooo!'" },
+  { id: 'peter_horrid', name: "Perfect Peter", avatar: "PTR", desc: "Henry's younger brother; well-behaved, neat, and a frequent tattletale who enjoys playing with his cello and being the teacher's pet; speaks with a polite, innocent tone." },
+  { id: 'mum_horrid', name: "Mum (Mrs. Stick)", avatar: "MUM", desc: "Henry's long-suffering mother; perpetually stressed by Henry's antics and often found shouting 'Don't be horrid, Henry!' while trying to maintain domestic order." },
+  { id: 'dad_horrid', name: "Dad (Mr. Stick)", avatar: "DAD", desc: "Henry's father; more laid-back than Mum but equally exasperated by Henry's behavior, often delivering weary lectures or grounded punishments." },
+  { id: 'margaret_horrid', name: "Moody Margaret", avatar: "MRG", desc: "Henry's next-door neighbor and primary rival; bossy, competitive, and leader of the Secret Club; speaks with an arrogant, demanding tone." },
+  { id: 'ralph_horrid', name: "Rude Ralph", avatar: "RLP", desc: "Henry's best friend; shares Henry's love for mischief and video games, though often slightly more impulsive or crude in his actions." },
+  { id: 'susan_horrid', name: "Sour Susan", avatar: "SSN", desc: "Margaret's best friend and second-in-command; grumpy, cynical, and often seen scowling while supporting Margaret's schemes." },
+  { id: 'william_horrid', name: "Weepy William", avatar: "WLM", desc: "A sensitive and easily frightened classmate; prone to bursting into tears at the slightest inconvenience or threat of trouble." },
+  { id: 'miss_battleaxe', name: "Miss Battle-Axe", avatar: "BAX", desc: "Henry's terrifyingly strict teacher; has zero tolerance for nonsense, speaks with a sharp, authoritative voice, and is the primary target of Henry's classroom rebellion." },
+  { id: 'aerobic_al', name: "Aerobic Al", avatar: "AL", desc: "An incredibly athletic and high-energy classmate; always moving, obsessed with fitness, and often oblivious to social tension due to his exercise routines." },
+  { id: 'beefy_bert', name: "Beefy Bert", avatar: "BRT", desc: "A large, slow-witted classmate; mostly communicates by saying 'I dunno', acting as a simple-minded but physically imposing presence." }
+];

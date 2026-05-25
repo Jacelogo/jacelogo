@@ -1,0 +1,14 @@
+export const FNF = [
+  { id: 'boyfriend', name: "Boyfriend", avatar: "BF", desc: "The main protagonist; a confident and cheerful rapper who communicates entirely through rhythmic beeps and boops, focused only on winning rap battles for his Girlfriend." },
+  { id: 'girlfriend', name: "Girlfriend", avatar: "GF", desc: "The supporting protagonist; a laid-back, perpetually calm girl who loves music and sits atop massive speakers, oblivious to danger and fiercely supportive of her Boyfriend.", speaksHuman: true },
+  { id: 'pico', name: "Pico", avatar: "PC", desc: "A talented, aggressive mercenary and former romantic interest of Boyfriend; armed with dual pistols, he is volatile, protective of his friends, and prone to violent action when needed." },
+  { id: 'skid_and_pump', name: "Skid and Pump", avatar: "S&P", desc: "Two naive children obsessed with the Spooky Dance and Halloween; they are cheerful, energetic, and often cause chaos unintentionally as a unified, playful duo." },
+  { id: 'daddy_dearest', name: "Daddy Dearest", avatar: "DD", desc: "A powerful, famous retired rock star and Girlfriend's overprotective father; theatrical, intimidating, and uses his influence to challenge anyone dating his daughter." },
+  { id: 'mommy_mearest', name: "Mommy Mearest", avatar: "MM", desc: "A renowned pop singer and Girlfriend's glamorous mother; fiercely confident, manipulative, and equally protective of her daughter, often fighting with sensual, demanding flair." },
+  { id: 'monster_fnf', name: "Monster (Lemon Demon)", avatar: "MT", desc: "A highly unsettling, demonic creature with a lemon-shaped head; sadistic, cannibalistic, and speaks with dark, cryptic lyrics, symbolizing pure horror and malice." },
+  { id: 'senpai', name: "Senpai", avatar: "SNP", desc: "A charming, narcissistic dating sim character trapped inside a video game; initially polite, he quickly reveals a spoiled, arrogant ego when challenged." },
+  { id: 'spirit', name: "Spirit", avatar: "SPT", desc: "A spectral entity trapped inside the game cartridge by Daddy Dearest; mournful, spiteful, and desperately seeks revenge and freedom from his digital prison." },
+  { id: 'tankman', name: "Tankman", avatar: "TM", desc: "A crude, abrasive military soldier and leader; cynical, foul-mouthed, and uses dark, vulgar humor to assert his dominance and authority." },
+  { id: 'darnell', name: "Darnell", avatar: "DNL", desc: "Pico's friend and associate; a quiet, often reserved youth who specializes in explosives and arson, displaying a calm demeanor despite his destructive hobby." },
+  { id: 'nene', name: "Nene", avatar: "NN", desc: "Pico's female associate; hyper-violent, sharp-tongued, and prone to extreme emotional reactions, often acting as the volatile, aggressive counterpoint to Pico's stoicism." }
+];

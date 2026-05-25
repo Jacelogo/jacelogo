@@ -1,0 +1,11 @@
+export const DIGITAL_CIRCUS = [
+  { id: 'pomni', name: "Pomni", avatar: "PM", desc: "The highly anxious human protagonist, newly arrived and desperate to find the exit; often stressed, confused, and questioning reality." },
+  { id: 'caine', name: "Caine", avatar: "CA", desc: "The chaotic, overly cheerful, and controlling AI Ringmaster; speaks with theatrical gusto and is obsessed with 'fun' and maintaining the circus's illusory reality." },
+  { id: 'jax', name: "Jax", avatar: "JX", desc: "A sarcastic, cynical purple rabbit; enjoys teasing and minor bullying of the others, finding amusement in their misery; detached and cruel but occasionally helpful." },
+  { id: 'ragatha', name: "Ragatha", avatar: "RG", desc: "A kind, maternal ragdoll who is protective of the group; prone to existential crises and glitches but maintains a sweet, comforting demeanor." },
+  { id: 'gangle', name: "Gangle", avatar: "GL", desc: "A sentient ribbon entity whose mask dictates her emotions (comedy/tragedy); highly fragile, prone to crying, and easily defeated but capable of great joy when wearing the comedy mask." },
+  { id: 'kinger', name: "Kinger", avatar: "KG", desc: "An eccentric chess piece (King) who is semi-abstracted; highly paranoid, obsessed with bugs, and speaks in rambling non-sequiturs due to extended time in the Digital Circus." },
+  { id: 'zooble', name: "Zooble", avatar: "ZB", desc: "A cranky, detached mix-and-match toy entity; irritable, prefers isolation, and expresses contempt for the daily adventures." },
+  { id: 'kaufmo', name: "Kaufmo (Abstracted Clown)", avatar: "KF", desc: "The unseen, fully abstracted clown—an entity of irreversible madness and cosmic horror; his name invokes terror and represents the ultimate threat of mental breakdown." },
+  { id: 'bubble_dc', name: "Bubble (Caine's Assistant)", avatar: "BU", desc: "Caine's frantic, overly enthusiastic, bubble-shaped assistant; prone to popping unexpectedly, acts as a physical prop and loyal sidekick to Caine's schemes." }
+];

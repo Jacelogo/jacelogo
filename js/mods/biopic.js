@@ -1,0 +1,4 @@
+export function biopicText(){
+  return 'Biopic directive (STRONG): Ground the story in verifiable life events and clear chronology—begin with a concise biographical summary line (name, major achievement, era). Provide a 3-act arc anchored by defining real-world moments (INCITING INCIDENT, RISE, FALL/RECKONING, LEGACY), include at least 3 historically plausible scenes with specific dates/locations or believable period detail, mark archival/flashback beats with "(ARCHIVE: ...)" and moral/legacy beats with "(LEGACY: ...)". Prioritize character-driven moral choices, avoid fabricating sensational crimes or defamatory claims; where speculative motive is used, label it as conjecture. Offer low-budget staging for era-specific production (practical costumes, implied crowds, voice-over narration options) and include a short suggested epigraph or closing caption to contextualize the subject\'s real-life impact.';
+}
+

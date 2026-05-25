@@ -1,0 +1,3 @@
+export function confessionalsText(){
+  return 'Reality Show Confessionals directive (STRONG): Periodically interrupt the action with "Confessional" segments where a single character speaks directly to a private camera in a plain room, commenting on their true feelings about the current scene. Label these with "(CONFESSIONAL: [Character Name])". Confessionals should be 2-4 lines, use candid and often contradictory-to-action dialogue, and include staging for a sudden "jump cut" in and out of the main timeline. Use these to heighten drama, reveal secrets, or provide comedic irony.\n';
+}

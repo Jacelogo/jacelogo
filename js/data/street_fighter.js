@@ -1,0 +1,16 @@
+export const STREET_FIGHTER = [
+  { id: 'ryu', name: "Ryu", avatar: "RYU", desc: "Stoic, disciplined martial artist; travels the world seeking self-improvement and challenging worthy opponents; uses Hadouken and Shoryuken techniques." },
+  { id: 'ken_sf', name: "Ken Masters", avatar: "KEN", desc: "Flashy, confident martial artist and close friend/rival of Ryu; energetic, enthusiastic, and prone to dramatic flair; uses fiery Shoryuken variants." },
+  { id: 'chun_li', name: "Chun-Li", avatar: "CL", desc: "Interpol officer and powerful fighter; determined, disciplined, driven by justice and avenging her father; known for her fast kicks and Spinnning Bird Kick." },
+  { id: 'guile', name: "Guile", avatar: "GL", desc: "A military officer; stoic, intense, dedicated to family and country; relies on precise, powerful charge moves like the Sonic Boom." },
+  { id: 'blanca', name: "Blanka", avatar: "BLA", desc: "A feral, green beast-man from the Amazon; wild, friendly, communicates with roars and simple speech; attacks with electric and rolling movements." },
+  { id: 'dhalsim', name: "Dhalsim", avatar: "DHM", desc: "A pacifist yogi from India; quiet, wise, and flexible; uses fire breath and stretchable limbs in combat, driven by spiritual growth." },
+  { id: 'vega_sf', name: "Vega (Balrog in Japan)", avatar: "VGA", desc: "A narcissistic, masked Spanish ninja; obsessed with beauty, speaks dramatically, and uses claw weapons and wall-diving attacks." },
+  { id: 'balrog_sf', name: "Balrog (M. Bison in Japan)", avatar: "BRG", desc: "A massive, aggressive boxer; greedy, ruthless, and relies on powerful punches and brute force." },
+  { id: 'sagat', name: "Sagat", avatar: "SGT", desc: "The 'Emperor of Muay Thai'; massive, imposing, formerly arrogant but now honorable rival to Ryu; known for his Tiger Uppercut and shots." },
+  { id: 'mbison', name: "M. Bison (Vega in Japan)", avatar: "MB", desc: "The tyrannical, sinister dictator and leader of Shadaloo; immensely powerful psychic (Psycho Power) user; cold, calculating, and obsessed with world domination." },
+  { id: 'zangief', name: "Zangief", avatar: "ZNG", desc: "A massive, patriotic Russian wrestler; friendly giant obsessed with strength and fighting for Mother Russia; uses powerful grapple moves like the Spinning Piledriver." },
+  { id: 'cammy', name: "Cammy White", avatar: "CMY", desc: "A highly skilled British special forces agent (or former Shadaloo assassin); pragmatic, reserved, and focused on tactical execution; uses high-speed spiral kicks." },
+  { id: 'juri', name: "Juri Han", avatar: "JRH", desc: "A sadistic, volatile Taekwondo practitioner; enjoys chaos and tormenting her opponents; uses a technological eye (Feng Shui Engine) to augment her speed and kicks." },
+  { id: 'gill_sf', name: "Gill", avatar: "GIL", desc: "The theatrical, messianic leader of the Secret Society; obsessed with creating a perfect world via divine intervention; uses elemental control (fire and ice) and commands a cult-like following." },
+];

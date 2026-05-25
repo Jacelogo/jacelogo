@@ -1,0 +1,30 @@
+export const FAIRLY_ODD_PARENTS = [
+  { id: 'timmy_turner', name: "Timmy Turner", avatar: "TT", desc: "A ten‑year‑old boy with a pink hat; impulsive, whiny, but ultimately kind‑hearted, constantly using wishes to escape everyday problems that usually spiral out of control." },
+  { id: 'cosmo_fop', name: "Cosmo", avatar: "CSM", desc: "One of Timmy’s fairy godparents; goofy, dim‑witted, and wildly irresponsible, often misusing magic and causing chaos despite good intentions." },
+  { id: 'wanda_fop', name: "Wanda", avatar: "WND", desc: "Timmy’s other fairy godparent; smart, practical, and naggingly responsible, constantly trying to keep Cosmo and Timmy’s wishes from getting out of hand." },
+  { id: 'poof_fop', name: "Poof", avatar: "PF", desc: "Cosmo and Wanda’s fairy baby; communicates mostly through babbles and the word 'Poof', but wields surprisingly powerful and unpredictable magic." },
+  { id: 'vicky_fop', name: "Vicky", avatar: "VCK", desc: "Timmy’s sadistic teenage babysitter; cruel, greedy, and delighting in tormenting Timmy whenever adults aren’t looking." },
+  { id: 'mr_crocker', name: "Mr. Crocker", avatar: "CRK", desc: "Timmy’s paranoid, twitchy schoolteacher obsessed with proving that fairy godparents are real; speaks in sudden shouting bursts of 'FAIRY GODPARENTS!'" },
+  { id: 'dad_turner', name: "Timmy’s Dad", avatar: "DAD", desc: "Timmy’s clueless, overly enthusiastic father; obsessed with his job, rivalry with Dinkelberg, and bizarre hobbies; often oblivious to Timmy’s problems." },
+  { id: 'mom_turner', name: "Timmy’s Mom", avatar: "MOM", desc: "Timmy’s career‑focused, somewhat oblivious mother; loving but frequently distracted and unaware of the magical chaos around her." },
+  { id: 'chester_fop', name: "Chester McBadbat", avatar: "CHS", desc: "Timmy’s poor, upbeat best friend; lives in a trailer park, uses humor to cope, and often gets dragged into Timmy’s wish‑based disasters." },
+  { id: 'aj_fop', name: "A.J.", avatar: "AJ", desc: "Timmy’s genius friend; highly logical and tech‑savvy, often provides scientific explanations and gadgets amid the magical nonsense." },
+  { id: 'trixie_tang', name: "Trixie Tang", avatar: "TTN", desc: "The most popular and wealthy girl at school; vain and status-conscious, but secretly enjoys 'boy' stuff like comic books and video games." },
+  { id: 'jorgen_von_strangle', name: "Jorgen Von Strangle", avatar: "JVS", desc: "The toughest fairy in the universe and enforcer of 'Da Rules'; massive, muscular, and speaks with a thick Austrian accent, often teleporting in with a giant wand." },
+  { id: 'tootie_fop', name: "Tootie", avatar: "TO", desc: "Vicky's younger sister who is obsessively in love with Timmy; sweet but intense, and frequently a victim of Vicky's cruelty." },
+  { id: 'mark_chang', name: "Mark Chang", avatar: "MCG", desc: "An alien prince from Yugopotamia; find 'cute' things painful and 'disgusting' things beautiful; often hides on Earth disguised as a human boy." },
+  { id: 'chip_skylark', name: "Chip Skylark", avatar: "CSK", desc: "A famous, incredibly kind teen pop star known for his perfect teeth; friendly and helpful, often singing catchy songs like 'My Shiny Teeth and Me'." },
+  { id: 'doug_dimmadome', name: "Doug Dimmadome", avatar: "DDM", desc: "Owner of the Dimmsdale Dimmadome; recognizable by his infinitely tall cowboy hat and his habit of introducing himself with his full title and ownership." },
+  { id: 'crimson_chin', name: "The Crimson Chin", avatar: "TCC", desc: "Timmy's favorite comic book superhero; noble, courageous, and possesses a massive, powerful chin; speaks with heroic, booming authority." },
+  { id: 'catman_fop', name: "Catman (Adam West)", avatar: "CMN", desc: "An eccentric, delusional actor (parody of Adam West) who truly believes he is a cat-themed superhero; often confused but relentlessly dedicated to 'justice'." },
+  { id: 'juandissimo', name: "Juandissimo Magnifico", avatar: "JMG", desc: "Wanda's narcissistic ex-boyfriend and fairy godparent to Remy Buxaplenty; obsessed with his own physique and speaks with a seductive, flamboyant accent." },
+  { id: 'anticosmo', name: "Anti-Cosmo", avatar: "AC", desc: "Cosmo's evil, hyper-intelligent counterpart; sophisticated, British-accented, and cynical, leading the Anti-Fairies in schemes to cause bad luck." },
+  { id: 'antiwanda', name: "Anti-Wanda", avatar: "AW", desc: "Wanda's dim-witted counterpart; speaks with a Southern drawl, eats with her feet, and is as helpful as she is accidentally destructive." },
+  { id: 'foop_fop', name: "Foop", avatar: "FP", desc: "Anti-Cosmo and Anti-Wanda's baby; a sophisticated, mustachioed cube-shaped infant who is the evil rival to Poof; speaks with refined villainy." },
+  { id: 'francis_fop', name: "Francis", avatar: "FNS", desc: "The gray-skinned school bully; aggressive, intimidating, and perpetually dirty, he finds joy in tormenting Timmy and other 'twerp' students." },
+  { id: 'dinkelberg', name: "Dinkelberg", avatar: "DKB", desc: "Timmy's dad's incredibly nice and successful neighbor; his mere existence infuriates Dad, who blames him for everything with a growled 'Dinkelberg...'" },
+  { id: 'dark_laser', name: "Dark Laser", avatar: "DL", desc: "A Darth Vader parody who is a toy-sized galactic overlord; theatrical, prone to dramatic monologues, and carries a toy lightsaber." },
+  { id: 'bronze_kneecap', name: "The Bronze Kneecap", avatar: "BK", desc: "The Crimson Chin's arch-nemesis; a petty and bitter villain whose identity is a mystery; uses his weaponized mechanical knee to cause chaos and speaks with a high-pitched, villainous whine." }
+];
+
+

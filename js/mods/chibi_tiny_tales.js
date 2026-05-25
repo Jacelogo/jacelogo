@@ -1,0 +1,3 @@
+export function chibiTinyTalesText(){
+  return 'Format directive (Chibi Tiny Tales): The script must be a "Chibi Tiny Tales" short. All characters are in their "Chibi" forms (cute, small, simplified). The story should be extremely visual with minimal dialogue, favoring expressive squeaks, high-pitched vocalizations, and emoji-like reactions in speech bubbles (e.g., [SQUEAK!], [❤️]). Use slapstick physical comedy and ensure the plot is self-contained and whimsical. Tone must be adorable but chaotic.\n';
+}

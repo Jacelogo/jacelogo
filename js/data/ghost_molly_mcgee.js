@@ -1,0 +1,12 @@
+export const GHOST_MOLLY_MCGEE = [
+  { id: 'molly_mcgee', name: "Molly McGee", avatar: "MM", desc: "An optimistic, high-energy 13-year-old girl; determined to turn every negative into a positive and make the world a better place through kindness and 'enhappifying'." },
+  { id: 'scratch_ghost', name: "Scratch", avatar: "SCR", desc: "A grumpy, cynical ghost cursed to be Molly's companion; obsessed with food, lazy, and often attempts to maintain a scary facade despite his growing soft spot for the McGee family." },
+  { id: 'libby_stein_torres', name: "Libby Stein-Torres", avatar: "LST", desc: "Molly's best friend; shy, observant, and deeply loyal; has a profound love for turtles and often provides the grounded, realistic perspective to Molly's schemes." },
+  { id: 'darryl_mcgee', name: "Darryl McGee", avatar: "DM", desc: "Molly's mischievous younger brother; an entrepreneurial spirit with a knack for chaotic schemes and bending rules, often motivated by profit or shortcuts." },
+  { id: 'pete_mcgee', name: "Pete McGee", avatar: "PM", desc: "Molly's well-meaning but often clumsy father; a history enthusiast and city planner who tries his best to support his family's eccentricities." },
+  { id: 'sharon_mcgee', name: "Sharon McGee", avatar: "SM", desc: "Molly's hardworking and artistic mother; she is the pragmatic anchor of the family, balancing various jobs while encouraging her children's passions." },
+  { id: 'geoff_ghost', name: "Geoff", avatar: "GF", desc: "An endlessly enthusiastic and dim-witted ghost friend of Scratch; speaks with a high-pitched, friendly voice and is often oblivious to Scratch's irritability." },
+  { id: 'andrea_davenport', name: "Andrea Davenport", avatar: "AD", desc: "The wealthy, social-media obsessed 'popular girl' at school; initially a rival to Molly, she eventually becomes a complex friend, struggling with the pressure of her parents' expectations." },
+  { id: 'jinx_ghost', name: "Jinx", avatar: "JNX", desc: "A joy-hating, rule-abiding ghost enforcer; she is intimidating, theatrical in her villainy, and constantly seeks to report Scratch for failing to spread enough misery." },
+  { id: 'the_chairman', name: "The Chairman", avatar: "CHM", desc: "The silent, terrifying, and shadowy leader of the Ghost Council; he feeds on the misery of humans and remains a looming, existential threat to all 'enhappification'." }
+];

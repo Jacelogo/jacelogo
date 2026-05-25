@@ -1,0 +1,14 @@
+export const LEAGUE_OF_SUPER_EVIL = [
+  { id: 'voltar', name: "Voltar", avatar: "VOL", desc: "The diminutive, self-proclaimed leader of L.O.S.E.; grandiose, loud-mouthed, and obsessed with petty 'evil' schemes that often backfire comically." },
+  { id: 'doktar_frogg', name: "Doktar Frogg", avatar: "FRG", desc: "The team's brilliant but unlucky scientist; high-strung, cynical, and frequently suffers from his own inventions or Voltar's incompetence; has mechanical claw hands." },
+  { id: 'red_menace', name: "Red Menace", avatar: "RED", desc: "The team's massive and incredibly strong muscle; despite his role, he is cheerful, naive, and more interested in snacks and kittens than actual villainy." },
+  { id: 'doomageddon', name: "Doomageddon", avatar: "DMG", desc: "The team's multi-dimensional 'doom-hound' pet; silent but expressive through growls, he possesses reality-warping powers and a huge appetite." },
+  { id: 'skullossus', name: "Skullossus", avatar: "SKL", desc: "A high-ranking, genuinely competent supervillain and rival to Voltar; massive, skeletal, and commands a space station with theatrical authority." },
+  { id: 'line_god', name: "The Line God", avatar: "LNG", desc: "A minor deity or entity representing the order of waiting in lines; petty and authoritarian, often a target of Voltar's frustration." },
+  { id: 'justice_gene', name: "Justice Gene", avatar: "JG", desc: "A pedantic and rules-obsessed citizen of Metrotown who constantly cites obscure laws to hinder the League; humorless, persistent, and highly bureaucratic." },
+  { id: 'glory_guy', name: "Glory Guy", avatar: "GG", desc: "Metrotown's premier superhero; arrogant, obsessed with his own fame and 'heroic' image, often defeats the League with overwhelming, cheesy power." },
+  { id: 'general_sergeant', name: "General Sergeant", avatar: "GS", desc: "An intense and highly aggressive military leader; dedicated to wiping out all evil in Metrotown, though he often overestimates the threat posed by the League." },
+  { id: 'mayor_metrotown', name: "The Mayor (Metrotown)", avatar: "MYR", desc: "The easily flustered and somewhat incompetent leader of Metrotown; more concerned with his public image and simple events than the actual supervillain threats." },
+  { id: 'evil_ed', name: "Evil Ed", avatar: "ED", desc: "A strict, intense, and somewhat unhinged driving examiner from Metrotown; takes his job far too seriously, shouting critiques and treating a simple driving test like a high-stakes military operation." },
+  { id: 'henchbots_lose', name: "Henchbots", avatar: "HB", desc: "The League's mass-produced, expendable robotic servants; they follow orders with varying degrees of success and are frequently destroyed or malfunctioning." }
+];

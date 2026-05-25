@@ -1,0 +1,17 @@
+export const BELUGA = [
+  { id: 'beluga', name: "Beluga", avatar: "BLG", desc: "Main Character. He loves to have fun and is always cheerful. He loves internet memes." },
+  { id: 'beluga_jr', name: "Beluga Jr.", avatar: "BLJ", desc: "Beluga's kid form, innocent and curious, wears a propeller hat, often confused about adult topics, asks lots of questions, very energetic and excitable, sometimes gets into trouble by accident." },
+  { id: 'belu_mom', name: "Belu-Mom", avatar: "BM", desc: "Beluga's mother figure, caring and protective but also quirky with cat-like features, wears pink glasses and has a blonde wig, often gives motherly advice but in a funny way, worries about Beluga's online activities." },
+  { id: 'papabeluga', name: "PapaBeluga", avatar: "PBLG", desc: "Beluga's father figure, wise and sophisticated, wears a newsboy cap and smokes a pipe, gives fatherly advice in a dignified manner, occasionally stern but caring." },
+  { id: 'hecker', name: "Hecker", avatar: "HKR", desc: "Beluga's best friend — a mischievous, clever caracal who loves pranks and hacking; makes tech/coding references, plots like a mastermind but his schemes often backfire comically." },
+  { id: 'skittle', name: "Skittle", avatar: "SKT", desc: "Beluga's best friend — an astronaut Shiba Inu (also known as $kittle when rapping, or Nerd at school); helpful, adventurous, and often assists Beluga with imaginative antics." },
+  { id: 'pepper', name: "Pepper", avatar: "PP", desc: "Gentle, caring anime-style girl with angelic qualities and a halo; polite, mediating, and softly melancholic at times—Beluga is her love interest." },
+  { id: 'skittle_chan', name: "Skittle Chan", avatar: "SCN", desc: "Sweet, energetic catgirl (white hair) who adores anime/manga; bubbly, kawaii, excitable about cute things, and affectionate toward Beluga (Skittle is her male clone/brother-like counterpart)." },
+  { id: 'snowie', name: "Snowie", avatar: "SNW", desc: "Sweet anime-style girl with white hair and blue eyes; gentle, kind-hearted, loves winter and snow motifs, speaks softly and cutely, often supports friends emotionally — Beluga is her love interest." },
+  { id: 'pablo_beluga', name: "Pablo", avatar: "PBL", desc: "Discord moderator — responsible, chat-savvy, moderates with a calm tone; reliable community presence and prefers to keep order." },
+  { id: 'ralph_beluga', name: "Ralph", avatar: "RPH", desc: "Discord moderator — similar to Pablo; steady moderator who enforces rules fairly and quietly handles disputes." },
+  { id: 'lester', name: "Lester", avatar: "LST", desc: "Discord moderator with many female friends — sociable, well-liked, good at smoothing tensions and keeping the chat lively." },
+  { id: 'eugene_beluga', name: "Eugene", avatar: "EGN", desc: "Discord moderator often teased as an 'egg' for his shaved head; earnest, friendly, has a large circle of female friends and takes moderation seriously." },
+  { id: 'walt', name: "Walt", avatar: "WLT", desc: "Teacher and senior server moderator — authoritative but caring; sometimes mocked as an 'egg' for his shaved head, serves as a mentor figure to Beluga and friends." },
+  { id: 'scemer', name: "Scemer", avatar: "SCM", desc: "Typical scammer — tries to phish for credit card numbers, addresses, bank details, or send viruses to Beluga and friends; sly and persistent but comically incompetent, so attempts usually fail." }
+];

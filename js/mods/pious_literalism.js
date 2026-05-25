@@ -1,0 +1,3 @@
+export function piousLiteralismText(){
+  return 'Pious Literalism directive (STRONG): Designate one character (label with "THE PIOUS ONE: [Name]") who misinterprets a simple moral, command, or religious-style rule with obsessive, extreme literalism. Their attempts to "be good" by following this rule must escalate into destructive, high-stakes, or absurdly over-the-top situations that everyone else finds alarming. Include 3 labeled beats "(LITERALISM: ...)" showing the character\'s faulty logic and unwavering, happy commitment to their misguided path.\n';
+}

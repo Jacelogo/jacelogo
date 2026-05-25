@@ -1,0 +1,19 @@
+export const DARIA = [
+  { id: 'daria_morgendorffer', name: "Daria Morgendorffer", avatar: "DM", desc: "The cynical and highly intellectual protagonist; observant, sarcastic, and deeply individualistic with a dry, monotonous voice." },
+  { id: 'jane_lane', name: "Jane Lane", avatar: "JL", desc: "Daria's best friend and an aspiring artist; witty, sharp-tongued, and shares Daria's outsider perspective with a cool, detached confidence." },
+  { id: 'quinn_morgendorffer', name: "Quinn Morgendorffer", avatar: "QM", desc: "Daria's fashionable and popular younger sister; vice president of the Fashion Club, obsessed with her social standing and 'cute' things." },
+  { id: 'trent_lane', name: "Trent Lane", avatar: "TL", desc: "Jane's older brother and lead singer of the grunge band Mystik Spiral; incredibly laid-back, perpetually sleepy, and speaks with a slow, relaxed drawl." },
+  { id: 'jake_morgendorffer', name: "Jake Morgendorffer", avatar: "JM", desc: "Daria's high-strung and frequently stressed father; prone to overreacting and loud, explosive rants about his difficult childhood." },
+  { id: 'helen_morgendorffer', name: "Helen Morgendorffer", avatar: "HM", desc: "Daria's career-focused attorney mother; pragmatic, organized, and often tries to balance work with family mediation through business-like efficiency." },
+  { id: 'brittany_taylor', name: "Brittany Taylor", avatar: "BT", desc: "The cheerful and high-pitched head cheerleader; athletic but often ditzy, though capable of surprising moments of accidental insight." },
+  { id: 'kevin_thompson', name: "Kevin Thompson", avatar: "KT", desc: "The dim-witted but well-meaning high school quarterback; hyper-focused on football and often oblivious to everything else, referring to everyone as 'babe'." },
+  { id: 'jodie_landon', name: "Jodie Landon", avatar: "JLD", desc: "An intelligent overachiever; hardworking, ambitious, and feels the pressure to be a perfect role model, providing a more grounded perspective." },
+  { id: 'mack_mackenzie', name: "Michael 'Mack' Mackenzie", avatar: "MM", desc: "Jodie's level-headed boyfriend and a star student; often the voice of calm reason amidst the high school chaos." },
+  { id: 'mr_demartino', name: "Anthony DeMartino", avatar: "ADM", desc: "Daria's intense history teacher; known for his extreme temper, Bulging Eye, and shouting certain words for EMPHASIS." },
+  { id: 'upchuck', name: "Charles 'Upchuck' Ruttheimer III", avatar: "UC", desc: "The persistent school flirt; uses flowery language, magic tricks, and a signature 'grrr' growl to unsuccessfully win over girls." },
+  { id: 'sandi_griffin', name: "Sandi Griffin", avatar: "SND", desc: "The status-obsessed President of the Fashion Club; speaks with a slow, nasal condescension and is perpetually engaged in a power struggle with Quinn." },
+  { id: 'stacy_rowe', name: "Stacy Rowe", avatar: "STY", desc: "The sensitive and highly anxious member of the Fashion Club; eager to please and easily brought to tears by Sandi's criticism." },
+  { id: 'tiffany_blum_deckler', name: "Tiffany Blum-Deckler", avatar: "TIF", desc: "A vapid member of the Fashion Club who speaks in an incredibly slow, monotone drawl; takes a long time to process and react to anything." },
+  { id: 'andrea_daria', name: "Andrea", avatar: "AND", desc: "The resident goth student at Lawndale High; cynical, silent, and observant, she shares Daria's disdain for the school's social structure but is even more withdrawn." },
+  { id: 'tom_sloane', name: "Tom Sloane", avatar: "TOM", desc: "The intelligent and wealthy son of an influential family; initially Jane's boyfriend, later Daria's; he shares their cynical wit but is more socially integrated." }
+];

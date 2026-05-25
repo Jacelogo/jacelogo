@@ -1,0 +1,10 @@
+export const COPS_DIC = [
+  { id: 'bulletproof_cops', name: "Baldwin P. 'Bulletproof' Vess", avatar: "BPV", desc: "The disciplined and courageous leader of C.O.P.S.; a cyborg with a bulletproof torso; stoic, highly strategic, and dedicated to law and order in Empire City." },
+  { id: 'p_j_oc_malley', name: "P.J. 'Longarm' O'Malley", avatar: "LAM", desc: "The experienced and principled officer; uses long, retractable mechanical arms for grappling and combat; reliable and possesses a strong moral compass." },
+  { id: 'mace_cops', name: "Walker 'Mace' Calhoun", avatar: "MCE", desc: "The team's tough and aggressive tactical expert; uses a specialized weapon system and speaks with focused, no-nonsense grit." },
+  { id: 'bowser_blitz_cops', name: "Bowser & Blitz (K-9)", avatar: "B&B", desc: "Officer Bowser and his robotic dog Blitz; Bowser is a dedicated handler, while Blitz is a highly mobile, mechanical tracking and combat unit." },
+  { id: 'big_boss_cops', name: "Brandon 'Big Boss' Babel", avatar: "BB", desc: "The primary antagonist and leader of C.R.O.O.K.S.; a massive, cigar-smoking crime lord who operates from the shadows; theatrical, ruthless, and obsessed with wealth and control." },
+  { id: 'berserko_cops', name: "Barney 'Berserko' Oh-He-Is-So-Stupid", avatar: "BSK", desc: "Big Boss's slow-witted and hyper-aggressive nephew; relies on brute strength and bumbling energy, often failing due to his lack of intelligence." },
+  { id: 'buttons_mcboom', name: "Buttons McBoom-Boom", avatar: "BMB", desc: "The machine-gun toting enforcer of C.R.O.O.K.S.; carries his weapons in a violin case and speaks with a dry, professional criminal tone." },
+  { id: 'ms_demure', name: "Ms. Demeanor", avatar: "MSD", desc: "The physically imposing and muscular female enforcer; highly competitive and relies on sheer strength to carry out C.R.O.O.K.S.' assignments." }
+];

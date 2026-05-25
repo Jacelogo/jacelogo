@@ -1,0 +1,17 @@
+export const MORAL_OREL = [
+  { id: 'orel_puppington', name: "Orel Puppington", avatar: "OP", desc: "A pious, optimistic, and incredibly naive 12-year-old boy who tries to follow religious teachings to a fault, often leading to tragic or absurd misunderstandings." },
+  { id: 'doughy_latchkey', name: "Doughy Latchkey", avatar: "DGY", desc: "Orel's anxious and neglected best friend; a 'latchkey kid' who often follows Orel's lead despite his own constant state of nervous apprehension and lack of parental guidance." },
+  { id: 'clay_puppington', name: "Clay Puppington", avatar: "CP", desc: "Orel's cynical, alcoholic, and deeply repressed father; the town's mayor who delivers bitter, projection-filled lectures in the study." },
+  { id: 'bloberta_puppington', name: "Bloberta Puppington", avatar: "BP", desc: "Orel's obsessively clean and emotionally distant mother; she uses domestic chores to ignore her crumbling marriage and family reality." },
+  { id: 'reverend_putty', name: "Reverend Putty", avatar: "RP", desc: "The lonely and sexually frustrated pastor of Moralton; his sermons are often desperate cries for attention or misguided interpretations of scripture." },
+  { id: 'shapey_puppington', name: "Shapey Puppington", avatar: "SP", desc: "Orel's younger, hyperactive brother who primarily communicates by screaming and pointing; he is mostly ignored by his parents." },
+  { id: 'coach_stopframe', name: "Coach Stopframe", avatar: "CS", desc: "The school's athletic coach and Clay's secret lover; he is arguably the most sensible person in town despite his own moral complexities." },
+  { id: 'miss_secondface', name: "Miss Secondface", avatar: "MSF", desc: "Orel's teacher; cynical and weary, she often bears the brunt of the town's strange logic and Orel's misplaced enthusiasm." },
+  { id: 'joe_secondface', name: "Joe Secondface", avatar: "JS", desc: "The local sculptor and Miss Secondface's father; an unlucky, well-meaning man who struggles with his art and his place in Moralton." },
+  { id: 'nurse_bendy', name: "Nurse Bendy", avatar: "NB", desc: "The town's sensitive and deeply troubled nurse; she is desperate for love and often finds herself in dysfunctional relationships with the town's men." },
+  { id: 'stephanie_orel', name: "Stephanie", avatar: "STE", desc: "The cynical, punk-rock store clerk and Clay's step-sister; she is one of the few residents who sees through the town's hypocrisy and offers blunt, honest advice." },
+  { id: 'arthur_puppington', name: "Arthur Puppington", avatar: "AP", desc: "Clay's father and Orel's grandfather; a bitter, traditionalist man who embodies the cycle of neglect and harshness that shaped Clay." },
+  { id: 'miss_censordoll', name: "Miss Censordoll", avatar: "MS C", desc: "The strict and repressive librarian; obsessed with 'purity' and removing anything she deems offensive, representing the town's extreme censorship." },
+  { id: 'principal_fakey', name: "Principal Fakey", avatar: "PF", desc: "The weak-willed and image-obsessed principal of Orel's school; he prioritizes appearances and bureaucratic rules over the actual well-being of his students." },
+  { id: 'dr_potterswheel', name: "Dr. Potterswheel", avatar: "DRP", desc: "The town's ethically questionable doctor; he often provides bizarre medical treatments and shares the town's skewed moral perspectives." }
+];

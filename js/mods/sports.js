@@ -1,0 +1,4 @@
+export function sportsText(){
+  return 'Sports directive (STRONG): Center action around athletic competition and game mechanics—define the sport (or hybrid sport) clearly, include 3–5 marked game beats (e.g., pre-game ritual, key plays, halftime adjustments, final clutch moment) labeled with "(PLAY: ...)" and "(HALFTIME: ...)", provide basic rules or win-conditions if they are non-obvious, stage practical action choreography (blocking, camera coverage, crowd reaction cues, SFX for hits/whistles), include athlete-specific training/conditioning beats and locker-room emotional moments, and supply low-budget staging tips for sports sequences (tight coverage, reuseable props, practical stunt doubles). Prioritize pacing that mirrors a match (build, momentum swings, climax) and include at least one clearly-described decisive play that determines the outcome.\n';
+}
+

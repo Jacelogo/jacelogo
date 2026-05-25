@@ -1,0 +1,3 @@
+export function nanobotTreatmentText(){
+  return 'Nano Bot Treatment directive (STRONG): Microscopic robots have been deployed—designate one character or object as "INFESTED". The nanobots can either repair, transform, or consume their host. Include 3 labeled nanobot beats (e.g., "(NANO-SWARM: ...)", "(RECONSTRUCTION: ...)") featuring high-pitched digital humming, shimmering silver visual effects, and characters reacting to involuntary physical changes. Provide staging notes for microscopic "inner-body" views or rapid mechanical evolution of the environment. Ensure the "Grey Goo" threat or "Super-Healing" benefit is a central conflict.\n';
+}

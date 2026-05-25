@@ -1,0 +1,10 @@
+export const RABBIDS = [
+  { id: 'generic_rabbid', name: "Rabbid (Generic)", avatar: "RB", desc: "Chaotic, wide-eyed, and unpredictable rabbit-like creature; communicates almost entirely through high-pitched screams ('BWAAAH!'), physical comedy, and impulsive curiosity." },
+  { id: 'rabbid_peach', name: "Rabbid Peach", avatar: "RP", desc: "Self-absorbed and social media-obsessed fighter; sassy, loves taking selfies in dangerous situations, and possesses surprisingly effective healing and defensive abilities." },
+  { id: 'rabbid_mario', name: "Rabbid Mario", avatar: "RM", desc: "Aggressive and brave brawler; prefers close-quarters combat, often rushing headlong into danger with a reckless, over-the-top heroic attitude." },
+  { id: 'professor_barranco', name: "Professor Barranco 3", avatar: "PB3", desc: "One of the intelligent, high-ranking Rabbid leaders; often seen with mismatched eyes (heterochromia), he orchestrates invasion plans and technical schemes with manic intensity." },
+  { id: 'serguei_rabbid', name: "Sergueï", avatar: "SRG", desc: "A massive, physically imposing Rabbid who serves as a bodyguard or enforcer; silent but intimidating, relying on brute strength and his sheer size." },
+  { id: 'rabbid_kong', name: "Rabbid Kong", avatar: "RK", desc: "A colossal, ape-like Rabbid; temperamental, loves bananas, and prone to massive tantrums that cause environmental destruction." },
+  { id: 'mad_rabbid', name: "Mad Rabbid", avatar: "MRB", desc: "An eccentric scientist Rabbid; often seen with messy hair and goggles, he invents bizarre, malfunctioning technology and reacts to failure with explosive frustration." },
+  { id: 'phantom_rabbid', name: "The Phantom (Rabbid)", avatar: "PHN", desc: "A theatrical, operatic Rabbid boss; egotistical, speaks (and sings) with dramatic flair, often insulting rivals through rhythmic insults and grandiose performances." }
+];

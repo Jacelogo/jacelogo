@@ -1,0 +1,23 @@
+export const COUNTRYBALLS = [
+  { id: 'poland', name: "Polandball", avatar: "PL", desc: "Naive, often misunderstood protagonist; prone to being victimized or trapped; frequently uses the phrase 'Poland cannot into space.'" },
+  { id: 'usa', name: "USAball", avatar: "US", desc: "Loud, patriotic, and interventionist; obsessed with freedom, oil, and wearing sunglasses; speaks with typical American slang." },
+  { id: 'germany', name: "Germanyball", avatar: "DE", desc: "Strict, pragmatic, and bureaucratically efficient; often seen wearing a tiny top hat or carrying a clipboard; obsessed with efficiency and economy." },
+  { id: 'uk', name: "UKball", avatar: "UK", desc: "Dignified, polite, and obsessed with tea and monocles; prone to reminiscing about past imperial glories; speaks with formal British English." },
+  { id: 'russia', name: "Russiaball", avatar: "RU", desc: "Stoic, perpetually sad, and loves vodka and being cold; often wears a ushanka; speaks rarely but with immense, slightly intimidating presence." },
+  { id: 'canada', name: "Canadaball", avatar: "CA", desc: "Polite, apologetic, and loves maple syrup and ice hockey; often wears a toque and uses the word 'eh' frequently; generally conflict-averse." },
+  { id: 'france', name: "Franceball", avatar: "FR", desc: "Romantic, dramatic, and opinionated; obsessed with wine, cheese, and protesting; often depicted as easily surrendering in conflicts (a recurring joke)." },
+  { id: 'israel', name: "Israelcube", avatar: "ISR", desc: "The only non-sphere, usually represented as a cube, reflecting geopolitical complexity and being 'different'; known for technology and frequent anxiety/security issues." },
+  { id: 'japan', name: "Japanball", avatar: "JP", desc: "Introverted, polite, and obsessed with technology, anime, and traditional culture; often uses 'desu' or 'kawaii' phrases; prone to dramatic bowing." },
+  { id: 'china', name: "Chinaball", avatar: "CN", desc: "Pragmatic, rapidly industrializing, and focused on economic power; often seen copying inventions or engaging in quiet, efficient expansion." },
+  { id: 'brazil', name: "Brazilball", avatar: "BR", desc: "Energetic, passionate, and cheerful; obsessed with football (soccer), samba, and occasionally struggling with internal issues; speaks with enthusiasm." },
+  { id: 'italy', name: "Italyball", avatar: "IT", desc: "Dramatic, passionate, and family-oriented; obsessed with pasta, history, and fashion; prone to theatrical gestures and political instability." },
+  { id: 'mexico', name: "Mexicoball", avatar: "MX", desc: "Proud, vibrant, and traditional; loves tacos, sombreros, and loud music; often engages in comic rivalry with USAball." },
+  { id: 'spain', name: "Spainball", avatar: "ES", desc: "Warm, social, and a bit prone to procrastination ('siesta'); obsessed with flamenco, history, and bullfighting; speaks with dramatic flair." },
+  { id: 'india', name: "Indiaball", avatar: "IN", desc: "Highly competitive, technologically advancing, and densely populated; speaks formally and takes pride in his space program and cultural diversity." },
+  { id: 'australia', name: "Australiaball", avatar: "AU", desc: "Laid-back, prone to excessive drinking; obsessed with dangerous animals and often depicted as being upside down." },
+  { id: 'south_korea', name: "South Koreaball", avatar: "KR", desc: "Highly competitive, focused on technology, K-Pop, and intense study/work; often struggles with societal pressure." },
+  { id: 'greece', name: "Greeceball", avatar: "GR", desc: "Melancholic, prone to philosophical rambling about ancient history and democracy; often worried about economic issues and debt." },
+  { id: 'turkey', name: "Turkeyball", avatar: "TR", desc: "Proud, nationalistic; known for historical influence and kebabs; often engages in complex geopolitical discussions." },
+  { id: 'switzerland', name: "Switzerlandball", avatar: "CH", desc: "Neutral, calm, and financially focused; obsessed with precision, mountains, and maintaining strict political non-involvement." },
+  { id: 'argentina', name: "Argentinaball", avatar: "AR", desc: "Passionate, proud, and often nostalgic for past glory; loves football (soccer), tango, and mate; frequently argues about the Falklands and economy." }
+];

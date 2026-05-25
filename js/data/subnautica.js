@@ -1,0 +1,13 @@
+export const SUBNAUTICA = [
+  { id: 'ryley_robinson', name: "Ryley Robinson (Player)", avatar: "RR", desc: "The silent protagonist/sole survivor of the Aurora crash; resourceful, determined, primarily communicates through physical action and resource management." },
+  { id: 'pda', name: "PDA (AI)", avatar: "PDA", desc: "The Player's personal digital assistant; pragmatic, monotone, often passive-aggressive when stating statistics, and delivers essential, sometimes ominous, logistical information." },
+  { id: 'reaper_leviathan', name: "Reaper Leviathan", avatar: "RL", desc: "Massive, highly aggressive predator; communicates through loud, deep roars and relentless, terrifying pursuit; embodies immediate, visceral danger." },
+  { id: 'sea_emperor', name: "Sea Emperor Leviathan", avatar: "SEL", desc: "Ancient, immense, intelligent creature; speaks telepathically with weary, maternal wisdom and focuses on ecological balance and seeking freedom." },
+  { id: 'ghost_leviathan', name: "Ghost Leviathan", avatar: "GL", desc: "Ethereal, haunting predator found in deeper zones; communicates through chilling, echoing cries and fast, spectral attacks; symbolizes deep-sea isolation and primal fear." },
+  { id: 'warper', name: "Warper (Mutated Entity)", avatar: "WP", desc: "Aggressive, teleporting hybrid creature; speaks in distorted, synthesized bursts of technical information and targets infected individuals with extreme prejudice." },
+  { id: 'al_an', name: "Al-An (Precursor AI)", avatar: "AA", desc: "Pragmatic, philosophical alien architect AI; speaks with objective detachment about complex problems and often dismisses human emotional concerns as inefficient." },
+  { id: 'marguerit_maida', name: "Marguerit Maida", avatar: "MM", desc: "Tough, cynical, legendary survivor from the Below Zero installment; speaks with gruff pragmatism, trusts nobody, and thrives on resourcefulness and self-reliance." },
+  { id: 'precursor_interface', name: "Precursor Interface", avatar: "PI", desc: "The automated defense/warning system of the alien structures; speaks with a cold, formal, authoritative voice delivering urgent, non-negotiable health warnings." },
+  { id: 'sunbeam_crew', name: "Sunbeam Crew (Distress Calls)", avatar: "SC", desc: "A desperate, hopeful, but ultimately doomed recovery team; communicates through crackling radio messages, highlighting human optimism quickly followed by catastrophic failure." },
+  { id: 'cuddlefish', name: "Cuddlefish", avatar: "CF", desc: "An adorable, small aquatic pet; highly affectionate, playful, communicates through cute chirps and happy gestures, and provides emotional support and companionship." }
+];

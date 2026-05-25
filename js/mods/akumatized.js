@@ -1,0 +1,3 @@
+export function akumatizedText(){
+  return 'Akumatized directive (STRONG): Designate one selected character (label with "AKUMATIZED: [Character Name]") as a victim of Hawk Moth’s corruption. Their personality must warp based on a specific negative emotion or grievance. Include 3–5 labeled beats: "(AKUMA: ...)" showing the butterfly’s approach, "(VILLAIN REVEAL: ...)" detailing their new name and powers, and "(MIRACULOUS LADYBUG: ...)" for the final purification. Hawk Moth (or a dark telepathic voice) must provide tempting, manipulative guidance in their head throughout the episode. The character must be reverted by the destruction of a specific "Akumatized Object".';
+}

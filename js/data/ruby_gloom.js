@@ -1,0 +1,10 @@
+export const RUBY_GLOOM = [
+  { id: 'ruby_gloom', name: "Ruby Gloom", avatar: "RG", desc: "The 'happiest girl in the world' living in a gothic mansion; relentlessly optimistic, kind-hearted, and loves finding the bright side of dark situations." },
+  { id: 'skull_boy', name: "Skull Boy", avatar: "SB", desc: "A creative, multi-talented boy who is constantly searching for his ancestors; intelligent, slightly dramatic, and prone to taking on new, elaborate identities." },
+  { id: 'iris_ruby', name: "Iris", avatar: "IRS", desc: "A hyper-active, daredevil cyclops girl; adventurous, energetic, and constantly jumping over things, often ignoring danger for the thrill." },
+  { id: 'misery_ruby', name: "Misery", avatar: "MSY", desc: "A girl cursed with continuous bad luck; speaks with a soft, mournful voice, brings storms wherever she goes, but possesses a hauntingly beautiful singing voice." },
+  { id: 'frank_len_ruby', name: "Frank & Len", avatar: "F&L", desc: "A two-headed blue monster and rock musicians; Frank is the more serious one while Len is more easily distracted; they often speak in unison or finish each other's musical riffs." },
+  { id: 'poe_ruby', name: "Poe (Crow)", avatar: "POE", desc: "A sophisticated, verbose crow who believes he is highly cultured; theatrical, speaks with an affected accent, and often reminisces about his 'aristocratic' past." },
+  { id: 'doom_kitty', name: "Doom Kitty", avatar: "DK", desc: "Ruby's silent, highly expressive pet cat; communicates through gestures, mime, and facial expressions; often the most observant member of the household." },
+  { id: 'scaredy_bat', name: "Scaredy Bat", avatar: "BAT", desc: "A bat who is terrified of everything, especially flying and the dark; speaks with a high-pitched, nervous tone and relies on Ruby for comfort." }
+];

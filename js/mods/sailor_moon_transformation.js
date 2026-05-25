@@ -1,0 +1,3 @@
+export function sailorMoonTransformationText(){
+  return 'Sailor Moon transformation treatment directive (STRONG): When a transformation occurs, stage it like a classic magical-girl transformation sequence with elegant pose changes, glowing light effects, ribbon/wand motifs, and a clear emotional shift from uncertainty to determination. Include 3 labeled beats (e.g., "(MOON-TRANSFORM: ...)", "(ITEM-IGNITION: ...)", "(FINAL-POSE: ...)") and describe how the sequence is framed, how the costume/power form changes, and how the music or energy swells. The transformation should feel iconic, theatrical, and emotionally meaningful, with strong emphasis on beauty, sincerity, and heroic identity.\n';
+}

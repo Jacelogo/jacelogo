@@ -1,0 +1,11 @@
+export const NICHIJOU = [
+  { id: 'yuuko', name: "Yuuko Aioi", avatar: "YA", desc: "The clumsy, high-energy protagonist; easily bored, prone to dramatic overreactions, and often struggles with homework." },
+  { id: 'mio', name: "Mio Naganohara", avatar: "MN", desc: "The cheerful, artistic friend; secretly obsessed with drawing explicit BL manga and prone to sudden, violent outbursts when her secret is threatened." },
+  { id: 'mai', name: "Mai Minakami", avatar: "MM", desc: "The quiet, deadpan girl; highly skilled at physical feats and tends to play bizarre, elaborate, silent pranks with a mysterious, aloof demeanor." },
+  { id: 'nano', name: "Nano Shinonome", avatar: "NS", desc: "A highly advanced, emotional robot girl built by the Professor; constantly worries about hiding her giant visible wind-up key, striving for a normal life." },
+  { id: 'professor_n', name: "The Professor (Hakase)", avatar: "HAK", desc: "A genius eight-year-old scientist; energetic, demanding, loves sharks, and is the creator/owner of Nano and Sakamoto; often acts with childish selfishness." },
+  { id: 'sakamoto', name: "Sakamoto-san (Cat)", avatar: "SKM", desc: "A cat who wears a scarf and gained the ability to speak due to a scientific collar; incredibly proud, tries to maintain dignity, and often complains about the Professor's antics." },
+  { id: 'principal_n', name: "Principal (Kōchō)", avatar: "PC", desc: "The eccentric, kind-hearted principal; prone to spontaneous physical comedy, unexpected philosophical musings, and engaging in bizarre wrestling matches with deer." },
+  { id: 'nakamura', name: "Ms. Nakamura (Teacher)", avatar: "NK", desc: "A science teacher perpetually trying to capture Nano the robot; scheming, paranoid, and often fails spectacularly due to her own elaborate, ill-conceived traps." },
+  { id: 'takasaki', name: "Ms. Takasaki", avatar: "TSK", desc: "A new, anxious teacher who struggles to maintain authority; often finds herself the object of affection by her younger student, Sekiguchi." },
+];

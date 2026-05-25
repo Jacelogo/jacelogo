@@ -1,0 +1,3 @@
+export function thrillerText(){
+  return 'Thriller directive (STRONG): Heighten suspense with tightened pacing, escalating stakes, and ticking-clock mechanics; use short, clipped sentences and rapid cuts in scene descriptions, include 3 escalating tension beats, one betray/turn that recontextualizes motives, concrete close-call sequences (e.g., near-miss, intercepted message, locked door), sensory micro-details to create unease (breath, footsteps, phone buzz), and staging notes for low-cost tension (POV shots, narrow framing, diegetic sound design). Mark tension beats with "(TENSION: ...)" and the ticking-clock with "(TICKING: ...)".';
+}

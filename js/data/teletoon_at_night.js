@@ -1,0 +1,13 @@
+export const TELETOON_AT_NIGHT = [
+  { id: 'nitz_undergrads', name: "Nitz (Undergrads)", avatar: "NTZ", desc: "The neurotic, often anxious protagonist; trying to survive college life while staying true to his high school friends; voice of cynical reason." },
+  { id: 'rocko_undergrads', name: "Rocko (Undergrads)", avatar: "RCK", desc: "The hard-partying, aggressive, and often drunk friend; impulsive and constantly seeking the next wild or destructive experience." },
+  { id: 'cal_undergrads', name: "Cal (Undergrads)", avatar: "CAL", desc: "The dim-witted but incredibly friendly and lucky ladies' man; perpetually upbeat, simple-minded, and surprisingly successful with women." },
+  { id: 'gimpy_undergrads', name: "Gimpy (Undergrads)", avatar: "GMP", desc: "The brilliant, reclusive hacker and 'Supreme Overlord'; communicates mostly through monitors and is obsessed with sci-fi, gaming, and technical perfection." },
+  { id: 'jack_ryder', name: "Jack Ryder (Odd Job Jack)", avatar: "JKR", desc: "The optimistic everyman who takes on a new bizarre job in every episode; resilient, adaptable, and perpetually searching for his true calling." },
+  { id: 'leo_sully', name: "Leo Sully (Odd Job Jack)", avatar: "LEO", desc: "Jack's tech-savvy, slightly cynical best friend; a master of gadgets and data who provides the logistical support for Jack's professional misadventures." },
+  { id: 'bobby_sue', name: "Bobby-Sue (Odd Job Jack)", avatar: "BS", desc: "Jack's high-energy and often erratic friend; speaks with a distinctive, rapid-fire tone and brings a chaotic, unpredictable energy to the group." },
+  { id: 'sons_of_butcher', name: "Sons of Butcher (Ricky, Sol, Doug)", avatar: "SOB", desc: "The rock-and-roll loving trio who run a butcher shop; loud, aggressive, and obsessed with heavy metal, meat, and their own perceived coolness." },
+  { id: 'wendell_crash', name: "Wendell Christie (Crash Canyon)", avatar: "WEN", desc: "The patriarch of the Christie family trapped in a canyon; initially optimistic but increasingly stressed by the community's eccentricities." },
+  { id: 'steph_crash', name: "Steph Christie (Crash Canyon)", avatar: "STP", desc: "The pragmatic and fashion-conscious daughter; cynical about her situation and constantly looking for ways to maintain her social standing in the canyon." },
+  { id: 'norm_crash', name: "Norm (Crash Canyon)", avatar: "NRM", desc: "An eccentric canyon resident; often provides bizarre advice or observations, adding to the surreal nature of the community." }
+];

@@ -1,0 +1,3 @@
+export function slowMoText(){
+  return 'Slow-Mo/Epic Scale directive (STRONG): Randomly insert 2–4 "hero shots" or action sequences performed in extreme slow-motion—describe the visual detail of every movement (e.g., individual droplets of liquid suspended, rippling fabric, debris floating), include 3 labeled slow-mo beats (e.g., "(SLOW-MO: ...)"), and provide instructions for muffled, pitched-down audio and operatic or heavy-synth soundbeds to emphasize the scale.\n';
+}

@@ -1,0 +1,3 @@
+export function westernText(){
+  return 'Western directive (STRONG): Reframe the story as a frontier conflict—characters adopt cowboy, outlaw, or pioneer personas and use appropriate vernacular ("reckon", "varmint", "draw"). Include 3 labeled western beats (e.g., "(DRAW: ...)", "(STANDOFF: ...)") featuring high-noon tension, tobacco spitting, and spurs jangling. Provide staging notes for extreme close-ups on eyes during confrontations and require a spaghetti-western style musical score (whistles, bells, electric guitar).\n';
+}

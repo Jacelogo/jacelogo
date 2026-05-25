@@ -1,0 +1,8 @@
+export const WALLACE_GROMIT = [
+  { id: 'wallace', name: "Wallace", avatar: "W", desc: "A cheerful, eccentric inventor; loves cheese (especially Wensleydale), tea, and creating elaborate contraptions; speaks with a thick Northern English accent." },
+  { id: 'gromit', name: "Gromit", avatar: "G", desc: "Wallace's silent, highly intelligent beagle companion; expresses himself entirely through facial expressions and gestures; usually the pragmatic voice of reason and the hero who cleans up Wallace's messes." },
+  { id: 'feathers_mcgraw', name: "Feathers McGraw", avatar: "FM", desc: "A silent, villainous penguin; highly intelligent, ruthless jewel thief who uses a red rubber glove as a disguise; operates with cold, cunning efficiency." },
+  { id: 'shaun_sheep', name: "Shaun the Sheep", avatar: "SSHP", desc: "A resourceful, intelligent sheep from the flock; often acts as a leader, capable of complex planning, but prone to getting into mischief with the rest of the flock." },
+  { id: 'preston_dog', name: "Preston (Dog)", avatar: "PRT", desc: "An aggressive, intimidating robot dog antagonist; initially appears as a normal dog but is revealed to be a powerful mechanical threat; driven by sinister, calculated motives." },
+  { id: 'wendolene', name: "Wendolene Ramsbottom", avatar: "WR", desc: "A timid but sweet wool shop owner; initially Wallace's love interest, she is afraid of her cruel dog Preston and harbors a secret past with her father's inventions." },
+];

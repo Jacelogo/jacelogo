@@ -1,0 +1,3 @@
+export function adventureText(){
+  return 'Adventure directive (STRONG): Anchor the story in a clear quest or journey with a visible objective, map out 3–5 distinct waypoints or obstacles (each with a short environmental challenge), include resource/limited-supply beats (e.g., low light, dwindling fuel, lost map), and require at least one high-stakes traversal set-piece (cliff crossing, narrow bridge, cave scramble) with practical stunt/VFX notes. Mark waypoint beats with "(WAYPOINT: ...)", obstacle checks with "(OBSTACLE: ...)", and the quest objective with "(QUEST: ...)". Emphasize exploration, discovery beats, and escalation of stakes as the team progresses.';
+}

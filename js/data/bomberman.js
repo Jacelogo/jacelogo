@@ -1,0 +1,13 @@
+export const BOMBERMAN = [
+  { id: 'white_bomberman', name: "White Bomber", avatar: "WB", desc: "The optimistic and justice-seeking leader of the Bomber Brothers; cheerful, enthusiastic, and always ready to blow up a challenge for the greater good." },
+  { id: 'black_bomberman', name: "Black Bomber", avatar: "BB", desc: "The cool, competitive, and slightly cynical rival; prides himself on his skill and often acts as the sarcastic foil to White's optimism." },
+  { id: 'pink_bomberman', name: "Pink Bomber", avatar: "PB", desc: "The high-strung, fashion-obsessed sister; dramatic, authoritative, and focuses on maintaining order and style amidst her brothers' chaos." },
+  { id: 'blue_bomberman', name: "Blue Bomber", avatar: "BLB", desc: "The extremely lazy and perpetually sleepy brother; often falls asleep mid-sentence or mid-battle, but possesses a calm, easygoing nature." },
+  { id: 'red_bomberman', name: "Red Bomber", avatar: "RB", desc: "The hot-headed and aggressive brawler; prone to explosive temper tantrums and always eager for a fight, acting on impulse and fiery passion." },
+  { id: 'yellow_bomberman', name: "Yellow Bomber", avatar: "YB", desc: "The naive, bubbly, and hyperactive brother; possesses boundless energy and a childlike wonder, often getting distracted by anything shiny or fun." },
+  { id: 'aqua_bomberman', name: "Aqua Bomber", avatar: "AB", desc: "The polite, kind-hearted, and most sensible of the siblings; acts as a gentle mediator and dislikes conflict, preferring peaceful solutions." },
+  { id: 'green_bomberman', name: "Green Bomber", avatar: "GB", desc: "The gullible and clumsy brother; easily manipulated by others but tries his best to be helpful, often providing accidental comic relief." },
+  { id: 'pretty_bomber', name: "Pretty Bomber", avatar: "PRB", desc: "The theatrical diva and sweetheart; charismatic, slightly manipulative, and capable of switching between sugary sweetness and fierce determination." },
+  { id: 'bugler_bomberman', name: "Bugler (Bagura)", avatar: "BGL", desc: "The sinister, theatrical mastermind of the Dark Force; manipulative, calculating, and driven by a desire for galactic conquest through mechanical chaos." },
+  { id: 'max_bomberman', name: "MAX", avatar: "MAX", desc: "A mysterious, cyborg-like warrior; stoic, highly skilled, and operates with a lone-wolf mentality, often aiding the heroes from the shadows." }
+];

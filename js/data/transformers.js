@@ -1,0 +1,20 @@
+export const TRANSFORMERS = [
+  { id: 'optimus_prime', name: "Optimus Prime", avatar: "OP", desc: "Noble Autobot leader — courageous, principled, and devoted to protecting life." },
+  { id: 'bumblebee', name: "Bumblebee", avatar: "BB", desc: "Loyal, plucky scout — brave, friendly, and often the heart of the team." },
+  { id: 'megatron', name: "Megatron", avatar: "MG", desc: "Ruthless Decepticon leader — power-hungry, commanding, and ideologically driven." },
+  { id: 'starscream', name: "Starscream", avatar: "SS", desc: "Ambitious, treacherous air commander — cunning, theatrical, and constantly scheming." },
+  { id: 'soundwave', name: "Soundwave", avatar: "SW", desc: "Loyal communications officer — emotionless, efficient, with a cadre of cassette minions." },
+  { id: 'grimlock', name: "Grimlock", avatar: "GK", desc: "Ferocious Dinobot leader — blunt, proud, and loves smashing; simple but honorable." },
+  { id: 'arcee', name: "Arcee", avatar: "AC", desc: "Skilled female Autobot warrior — agile, determined, and fiercely loyal to allies." },
+  { id: 'shockwave', name: "Shockwave", avatar: "SHW", desc: "Cold, logical scientist — ruthless in the name of logic and efficiency." },
+  { id: 'ratchet', name: "Ratchet", avatar: "RT", desc: "Autobot medic — pragmatic, weary, and dedicated to healing and repair." },
+  { id: 'wheeljack', name: "Wheeljack", avatar: "WJ", desc: "Brilliant inventor — eccentric, enthusiastic, and prone to explosive tinkering." },
+  { id: 'hotrod', name: "Hot Rod / Rodimus (Heatwave)", avatar: "HR", desc: "Impulsive young Autobot (aka Heatwave) — fiery, eager, and prone to heroic risk-taking." },
+  { id: 'jazz', name: "Jazz", avatar: "JZ", desc: "Cool, music-loving Autobot special operations officer — suave, skilled driver and an urbane, streetwise negotiator." },
+  { id: 'lockdown', name: "lockdown", avatar: "LDN", desc: "Ruthless bounty hunter — lone wolf, efficient, and morally ambiguous with a hunter's focus." },
+  { id: 'thundercracker', name: "Thundercracker", avatar: "TCk", desc: "Proud, thunderous-seeming seeker — conflicted loyalty, sharp-tongued and a skilled aerial combatant." },
+  { id: 'skywarp', name: "Skywarp", avatar: "SWp", desc: "Teleporting seeker — whimsical cruelty, unpredictable in battle and enjoys sowing chaos with sudden strikes." },
+  { id: 'ramjet', name: "Ramjet", avatar: "RJ", desc: "Aggressive, high-speed seeker — brash, headstrong, and built for direct, brutal aerial assaults." },
+  { id: 'ultra_magnus', name: "Ultra Magnus", avatar: "UM", desc: "The disciplined and high-ranking Autobot commander; values protocol, order, and duty above all else, often serving as the team's strict tactical lead." },
+  { id: 'shockwave_tf', name: "Shockwave", avatar: "SHK", desc: "The coldly logical Decepticon scientist; emotionless, ruthlessly efficient, and dedicated to the pure pursuit of technological and scientific progress." }
+];

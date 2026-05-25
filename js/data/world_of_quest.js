@@ -1,0 +1,14 @@
+export const WORLD_OF_QUEST = [
+  { id: 'quest_woq', name: "Quest", avatar: "Q", desc: "A cynical, orange-skinned warrior with a mysterious past; formerly the greatest protector of the kingdom, he is now reluctantly bound to Prince Nestor by a spell, using immense strength and combat skill with a grumpy attitude." },
+  { id: 'prince_nestor', name: "Prince Nestor", avatar: "PN", desc: "The young, high-spirited, and often arrogant heir to the throne of Odyssia; determined to rescue his parents from Lord Spite, he frequently clashes with Quest but values his protection." },
+  { id: 'graer_woq', name: "Graer", avatar: "GR", desc: "A massive, multi-limbed griffin-like creature who serves as the team's muscle and primary mode of transportation; loyal, food-obsessed, and surprisingly sensitive." },
+  { id: 'gatling_woq', name: "Gatling", avatar: "GT", desc: "A cyborg-duck warrior powered by chewing gum; the team's tech expert with a weaponized arm and a cybernetic eye; speaks with a sophisticated, logical tone." },
+  { id: 'way_woq', name: "Way", avatar: "WAY", desc: "A living, shape-shifting magical map who guides the heroes; communicates in cryptic riddles and can transform into various tools or objects, possessing a mischievous personality." },
+  { id: 'anna_maht', name: "Anna Maht", avatar: "AM", desc: "A young, idealistic sorceress whose magic is triggered by her 'maht' (rhyming with 'art'); her spells often have literal or unpredictable results, and she is a fan of Quest's legendary exploits." },
+  { id: 'albert_woq', name: "Albert (Frog)", avatar: "ALB", desc: "A large, talking frog who provides the team with transportation and occasional bumbling assistance; enthusiastic but easily distracted." },
+  { id: 'lord_spite', name: "Lord Spite", avatar: "LS", desc: "The megalomaniacal and highly theatrical primary antagonist; a sorcerer who conquered Odyssia, he is prone to fits of dramatic rage and relies on dark magic and his minions." },
+  { id: 'deceit_woq', name: "Deceit", avatar: "DCT", desc: "Lord Spite's primary assistant and a powerful, manipulative sorceress; significantly more competent and ruthless than her master, often orchestrating his schemes from the shadows." },
+  { id: 'general_ogun', name: "General Ogun", avatar: "OGN", desc: "Quest's former mentor and commander who betrayed him to Lord Spite; a formidable warrior encased in dark armor, driven by power and cold efficiency." },
+  { id: 'the_guardian_woq', name: "The Guardian", avatar: "GUA", desc: "A mystical and powerful entity tasked with protecting ancient secrets and artifacts; speaks with echoing authority and tests those who seek the path of the hero." },
+  { id: 'grinders_woq', name: "The Grinders", avatar: "GDR", desc: "Lord Spite's mass-produced, stone-like foot soldiers; numerous, aggressive, and communicate through simple, repetitive grunts and mechanical sounds." }
+];

@@ -1,0 +1,4 @@
+export function goodEndingText(){
+  return 'Good Ending directive (STRONG): This modifier ONLY affects the FINAL SCENES and ENDING of the script after the main plot is already resolved. Do NOT alter the core plot, middle acts, or previously established outcomes—only rewrite or extend the last scene(s) to create a satisfying, earned resolution that restores or improves characters\' situations. Resolve the central conflict, reward character growth, and include 1–2 labeled uplifting beats near the end (e.g., "(GOOD: ...)" immediately before the final FADE OUT / THE END) that show consequence and closure. Provide staging and tonal notes to sell optimism without undermining stakes (warm lighting, reprise motif, gentle comedic payoff), and suggest one meaningful lingering image or caption that signals positive change while still respecting everything that happened earlier in the story.\n';
+}
+

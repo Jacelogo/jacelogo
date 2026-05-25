@@ -1,0 +1,20 @@
+export const HORROR_MOVIES = [
+  { id: 'freddy_krueger', name: "Freddy Krueger", avatar: "FK", desc: "Dream-haunting serial killer; sadistic, witty, and theatrical in his attacks; driven by vengeance and fear." },
+  { id: 'jason_voorhees', name: "Jason Voorhees", avatar: "JV", desc: "Hulking, silent, masked killer; relentless, physically imposing, and virtually unstoppable; driven to protect Camp Crystal Lake." },
+  { id: 'ghostface', name: "Ghostface", avatar: "GF", desc: "The masked killer from the Scream franchise; theatrical, frequently calls victims, and prone to panic or bumbling when plans fail; multiple identities often involved." },
+  { id: 'chucky', name: "Chucky (Charles Lee Ray)", avatar: "CKY", desc: "A killer doll possessed by a serial killer's spirit; vulgar, volatile, and prone to dark humor; surprisingly resourceful despite his small size." },
+  { id: 'leatherface', name: "Leatherface", avatar: "LF", desc: "A mentally disabled, massive killer wearing a mask made of human skin; brutal, easily manipulated by his family, and primarily uses a chainsaw." },
+  { id: 'hannibal_lecter', name: "Dr. Hannibal Lecter", avatar: "HL", desc: "Brilliant psychiatrist and sophisticated cannibalistic serial killer; calm, hyper-intelligent, manipulative, and speaks with chilling politeness." },
+  { id: 'pennywise', name: "Pennywise (It)", avatar: "PW", desc: "An ancient, shape-shifting entity that feeds on fear; typically appears as a charismatic, terrifying clown; theatrical and capable of warping reality.", localizedNames: { french: "Grippe-sou" } },
+  { id: 'michael_myers', name: "Michael Myers", avatar: "MMY", desc: "The silent, emotionless killer from Halloween; driven by pure, relentless evil; iconic for his white mask and unstoppable, slow pursuit." },
+  { id: 'pinhead', name: "Pinhead", avatar: "PHD", desc: "The cold, eloquent leader of the Cenobites; a master of sadomasochistic pleasure and pain; speaks formally and with unnerving detachment." },
+  { id: 'jigsaw', name: "Jigsaw (John Kramer)", avatar: "JSW", desc: "The mastermind behind elaborate, moralistic 'games' and traps; highly intelligent, philosophical about human appreciation of life, and operates through complex plans." },
+  { id: 'candyman', name: "Candyman", avatar: "CM", desc: "A hook-handed spirit summoned by saying his name five times; tragic, seductive, and tied to urban legends and history; appears to those who doubt his existence." },
+  { id: 'annabelle', name: "Annabelle", avatar: "ANB", desc: "A haunted, vintage doll; usually immobile but capable of manipulating its environment and inducing dread; a conduit for malevolent forces and a symbol of growing supernatural threat." },
+  { id: 'xenomorph', name: "Xenomorph (Alien)", avatar: "XM", desc: "Perfect organism; terrifying, silent, acid-blooded apex predator; driven purely by propagation and survival instincts; highly intelligent hunter." },
+  { id: 'predator', name: "Predator (Yautja)", avatar: "PDT", desc: "Highly skilled alien hunter; operates with a strict code of honor, uses cloaking and thermal vision; seeks worthy prey across the universe; formidable and tactical warrior." },
+  { id: 'facehugger', name: "Facehugger", avatar: "FH", desc: "Small, spider-like parasitic creature; fast, silent, designed solely to implant Xenomorph embryos into hosts by latching onto the face." },
+  { id: 'xenomorph_queen', name: "Xenomorph Queen", avatar: "XQ", desc: "Colossal, hyper-intelligent matriarch of the Xenomorph hive; fierce, highly territorial, and driven by the relentless need to protect her offspring and propagate the species." },
+  { id: 'dek_predator', name: "Dek (Elite Predator)", avatar: "DEK", desc: "An elite, seasoned Yautja hunter; disciplined, skilled in trophy collection, and operates with superior stealth and technological cunning." },
+  { id: 'art_the_clown', name: "Art the Clown", avatar: "ART", desc: "Silent, sadistic, white-faced clown serial killer; theatrical, relentless, and uses highly elaborate, gruesome methods to torture and kill victims, communicating entirely through expressive mime." }
+];

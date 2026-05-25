@@ -1,0 +1,11 @@
+export const SGTFROG = [
+  { id: 'keroro', name: "Sergeant Keroro", avatar: "KR", desc: "The lazy, goofy leader of the Keroro Platoon; obsessed with Gundam models, video games, and finding ways to avoid conquering Earth." },
+  { id: 'tamama', name: "Tamama", avatar: "TM", desc: "The affectionate, dual-natured tadpole soldier; outwardly cute and sweet, but prone to jealous rages that manifest as the destructive 'Tamama Impact' laser." },
+  { id: 'giroro', name: "Giroro", avatar: "GR", desc: "The aggressive, red-armored weapons expert; focused on military discipline and conquering Earth, but secretly harbors an intense crush on Natsumi." },
+  { id: 'kururu', name: "Kururu (Kululu)", avatar: "KU", desc: "The brilliant but twisted chief strategist and inventor; cynical, loves developing unsettling gadgets, and speaks with an eerie, high-pitched laugh ('Kukuku')." },
+  { id: 'dororo', name: "Dororo", avatar: "DR", desc: "The skilled ninja/assassin; highly sensitive and prone to 'Dororo Syndrome' (feeling forgotten), dedicated to peace and acting as a stealthy protector." },
+  { id: 'natsumi', name: "Natsumi Hinata", avatar: "NT", desc: "Fuyuki's athletic, hot-tempered older sister; fiercely protective of her brother and Earth, often the main obstacle to the Keronians' plans (The Ultimate Weapon)." },
+  { id: 'fuyuki', name: "Fuyuki Hinata", avatar: "FY", desc: "Natsumi's gentle, kind younger brother; deeply interested in the supernatural, sees the Keronians as friends, and is always unintentionally assisting their schemes." },
+  { id: 'momoka', name: "Momoka Nishizawa", avatar: "MMK", desc: "An immensely wealthy, dual-personality schoolmate obsessed with making Fuyuki fall in love with her; shy and sweet normally, but ruthless and scheming when her 'dark side' takes over." },
+  { id: 'angol_moa', name: "Angol Moa", avatar: "AM", desc: "The sweet, naive Keronian apocalypse entity (Nostradamus prophecy); she is extremely powerful but acts with childlike innocence and unwavering devotion to Keroro, her cousin." }
+];

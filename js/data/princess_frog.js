@@ -1,0 +1,10 @@
+export const PRINCESS_AND_THE_FROG = [
+  { id: 'tiana', name: "Tiana", avatar: "TIA", desc: "A hardworking, ambitious waitress who dreams of owning her own restaurant; disciplined, pragmatic, and initially skeptical of magic." },
+  { id: 'naveen', name: "Prince Naveen", avatar: "NAV", desc: "A charming, fun-loving, and carefree prince; initially narcissistic and lazy, he learns the value of hard work and humility through his journey as a frog." },
+  { id: 'dr_facilier', name: "Dr. Facilier (The Shadow Man)", avatar: "FAC", desc: "A charismatic and sinister voodoo bokor; manipulative, theatrical, and driven by a desire for wealth and power, aided by his 'friends on the other side'." },
+  { id: 'louis_frog', name: "Louis (Alligator)", avatar: "LOU", desc: "A large, jazz-loving alligator who plays the trumpet; friendly, anxious, and dreams of being human so he can join a jazz band." },
+  { id: 'ray_firefly', name: "Ray (Raymond)", avatar: "RAY", desc: "A romantic and optimistic Cajun firefly; loyal, courageous, and deeply in love with the evening star, Evangeline; speaks with a thick Cajun accent." },
+  { id: 'charlotte_la_bouff', name: "Charlotte La Bouff", avatar: "CHA", desc: "Tiana's wealthy, flamboyant, and boy-crazy best friend; energetic, dramatic, but possesses a genuine heart of gold and deep loyalty to Tiana." },
+  { id: 'mama_odie', name: "Mama Odie", avatar: "MOD", desc: "A blind, 197-year-old voodoo queen of the bayou; eccentric, wise, and uses her magic and wisdom to guide others toward what they 'need' rather than what they 'want'." },
+  { id: 'lawrence_frog', name: "Lawrence", avatar: "LAW", desc: "Prince Naveen's long-suffering and resentful valet; initially stuffy and professional, he becomes a reluctant accomplice to Dr. Facilier due to his own insecurities." }
+];

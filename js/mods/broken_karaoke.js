@@ -1,0 +1,3 @@
+export function brokenKaraokeText(){
+  return 'Format directive (Broken Karaoke): The script must follow the "Broken Karaoke" format. Characters perform a musical number that is a parody of a familiar song, but the lyrics are "broken"—comically literal, meta-aware, or failing to rhyme in absurd ways. Include staging for rhythmic failure, awkward pauses, and character commentary on the quality of the song. Mark the lyrics clearly with [LYRICS] and include parenthetical musical cues for the "glitched" backing track.\n';
+}

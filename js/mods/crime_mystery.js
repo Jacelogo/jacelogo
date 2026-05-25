@@ -1,0 +1,3 @@
+export function crimeMysteryText(){
+  return 'Crime/Mystery directive (STRONG): Anchor the story with a clear central crime or enigma, provide a concrete investigation arc (initial discovery, lead escalation, false lead, reveal), include clues (3–6) that are discoverable and misdirecting, name investigators/antagonists, supply motive/clues for suspects, and include staging/forensic details and low-budget investigative alternatives (e.g., interviews, CCTV, found footage). Mark clue beats with "(CLUE: ...)", red herrings with "(RED HERRING: ...)", and the reveal with "(REVEAL: ...)".';
+}

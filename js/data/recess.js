@@ -1,0 +1,12 @@
+export const RECESS = [
+  { id: 'tj_detweiler', name: "T.J. Detweiler", avatar: "TJ", desc: "The charismatic leader of the group and master of playground schemes; optimistic, loyal, and always ready to stand up for his friends against injustice." },
+  { id: 'vince_lasalle', name: "Vince LaSalle", avatar: "VNC", desc: "The premier athlete of the playground; cool, competitive, and exceptionally talented at every sport, but remains a humble and dedicated friend." },
+  { id: 'spinelli', name: "Ashley Spinelli", avatar: "SPN", desc: "The group's tough and aggressive enforcer; short-tempered and fiercely independent, she hides a sensitive side and a talent for art behind her leather jacket." },
+  { id: 'gretchen_grundler', name: "Gretchen Grundler", avatar: "GRT", desc: "The hyper-intelligent technical genius; highly logical, observant, and often uses her scientific knowledge to solve the group's problems." },
+  { id: 'mikey_blumberg', name: "Mikey Blumberg", avatar: "MKY", desc: "The gentle giant and philosophical soul; a talented singer and poet with a sensitive heart and a profound appreciation for beauty and food." },
+  { id: 'gus_griswald', name: "Gus Griswald", avatar: "GUS", desc: "The new kid and son of a military officer; initially timid and rule-abiding, he grows in confidence and becomes the group's tactical expert." },
+  { id: 'king_bob_recess', name: "King Bob", avatar: "KNG", desc: "The self-appointed ruler of the playground; obsessed with his own legacy and playground law, he speaks with theatrical authority from his jungle-gym throne." },
+  { id: 'miss_finster', name: "Miss Finster", avatar: "FNS", desc: "The strict and formidable playground monitor; lives for rules and discipline, serving as the primary antagonist to the children's freedom." },
+  { id: 'randall_recess', name: "Randall Weems", avatar: "RAN", desc: "The playground snitch and Finster's loyal informant; sneaky, unpopular, and constantly looking for information to trade for favor." },
+  { id: 'principal_prickly', name: "Principal Prickly", avatar: "PRK", desc: "The cynical and often grumpy principal of Third Street School; though he clashes with T.J., he occasionally reveals a hidden understanding of childhood spirit." }
+];

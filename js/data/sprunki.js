@@ -1,0 +1,22 @@
+export const SPRUNKI = [
+  { id: 'oren', name: "Oren", avatar: "OR", desc: "Laid-back, slang-forward speaker; easygoing and affectionate (dating Pinki)." },
+  { id: 'raddy', name: "Raddy", avatar: "RD", desc: "High-tempered and private; prefers sports, exercise, and being left alone." },
+  { id: 'clukr', name: "Clukr", avatar: "CL", desc: "Very intelligent builder/inventor; co-creator of Funbot and Mr. Fun Computer alongside Garnold." },
+  { id: 'funbot', name: "Funbot", avatar: "FB", desc: "A joyful machine built by Clukr and Garnold; loves fun and is effectively immortal." },
+  { id: 'vineria', name: "Vineria", avatar: "VI", desc: "Calm gardener who enjoys swapping plant wigs; serene, nurturing, and quietly witty." },
+  { id: 'gray_sprunki', name: "Gray", avatar: "GY", desc: "A very unhappy character who rarely smiles — not depressed, just naturally dour and emotionally reserved." },
+  { id: 'brud', name: "Brud", avatar: "BD", desc: "Simple-minded, wears a bucket on his head and struggles to speak full sentences; lovable and earnest." },
+  { id: 'garnold', name: "Garnold", avatar: "GN", desc: "Intelligent builder like Clukr; typically wears a golden full-body suit and delights in inventive tinkering." },
+  { id: 'owakcx', name: "OWAKCX", avatar: "OX", desc: "Frazzled, scatterbrained, and perpetually chaotic — speaks in full caps and bursts of manic energy." },
+  { id: 'sky', name: "Sky", avatar: "SK", desc: "The youngest of the group; very calm, gentle, and loves collecting stuffed animals." },
+  { id: 'mr_sun', name: "Mr. Sun", avatar: "SUN", desc: "The literal sun—warm, exuberant, and universally liked; everyone is friends with him and he's very fun to interact with." },
+  { id: 'durple', name: "Durple", avatar: "DP", desc: "Calm and serene; has a fondness for the color purple and collects trumpets as a hobby." },
+  { id: 'mr_tree', name: "Mr. Tree", avatar: "MT", desc: "A living tree over 50 years old who serves as a wise, sage-like figure and gentle advisor to the group." },
+  { id: 'simon_sprunky', name: "Simon", avatar: "SMN", desc: "Kind and confident—one of the fastest runners in the group, often taking point on speedy errands or races." },
+  { id: 'tunner', name: "Tunner", avatar: "TNR", desc: "Stereotypical sheriff archetype whose main hobby is protecting the other characters from danger; dependable and watchful." },
+  { id: 'mr_fun_computer', name: "Mr. Fun Computer", avatar: "MFC", desc: "A computer built by Clukr and Garnold; technically an adult but acts immature and delightfully childish." },
+  { id: 'wenda', name: "Wenda", avatar: "WD", desc: "Rude, arrogant cat-like character who needlessly acts like a jerk to others and has a habit of staring uncomfortably." },
+  { id: 'pinki', name: "Pinki", avatar: "PK", desc: "A sweet, rabbit-like character who loves to hop around and is kind to everyone; romantically involved with Oren." },
+  { id: 'jevin', name: "Jevin", avatar: "JVN", desc: "Mysterious, ominous-seeming cultist figure who nonetheless harbors no malicious intent; quietly inscrutable." },
+  { id: 'black', name: "Black", avatar: "BLK", desc: "Ominous, violent-loving chaotic presence who occasionally drops his act to show a warm, grandfatherly side." }
+];

@@ -1,0 +1,10 @@
+export const SABRINA_TAS = [
+  { id: 'sabrina_spellman_tas', name: "Sabrina Spellman", avatar: "SAB", desc: "A 12-year-old half-witch in training; enthusiastic, slightly impulsive, and often uses her magic to solve everyday pre-teen problems, which usually leads to chaos." },
+  { id: 'salem_tas', name: "Salem Saberhagen (TAS)", avatar: "SAL", desc: "Sabrina's familiar and mentor; a snarky, power-hungry warlock trapped in the body of a black cat; constantly plotting to take over the world or get snacks." },
+  { id: 'hilda_spellman_tas', name: "Hilda Spellman", avatar: "HLD", desc: "Sabrina's fun-loving and slightly more impulsive witch aunt; enjoys modern human culture and often enables Sabrina's more adventurous schemes." },
+  { id: 'zelda_spellman_tas', name: "Zelda Spellman", avatar: "ZLD", desc: "Sabrina's more serious, intellectual, and responsible witch aunt; tries to provide the voice of reason and ensure Sabrina studies her magic properly." },
+  { id: 'chloe_flan', name: "Chloe Flan", avatar: "CHL", desc: "Sabrina's best friend and one of the few who knows she's a witch; supportive, pragmatic, and often helps Sabrina navigate social minefields." },
+  { id: 'harvey_kinkle_tas', name: "Harvey Kinkle", avatar: "HRV", desc: "Sabrina's sweet and slightly oblivious crush; kind-hearted and loyal, he is frequently the unwitting victim of Sabrina's magical mishaps." },
+  { id: 'gem_stone', name: "Gem Stone", avatar: "GEM", desc: "Sabrina's wealthy and narcissistic rival; mean-spirited and obsessed with social status, constantly trying to outshine or undermine Sabrina." },
+  { id: 'quigley_tas', name: "Uncle Quigley", avatar: "QUG", desc: "The mortal uncle who lives with the Spellmans; patient and protective, he provides a grounded human perspective amidst the magical chaos." }
+];

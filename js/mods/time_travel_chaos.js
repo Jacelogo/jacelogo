@@ -1,0 +1,3 @@
+export function timeTravelChaosText(){
+  return 'Time Travel Chaos directive (STRONG): Introduce sudden temporal shifts where characters or objects from different eras appear unexpectedly—label 3–5 time anomalies with "(TIME-WARP: ...)", include subtle continuity paradoxes (e.g., a character meets a version of themselves from 5 minutes ago), and provide staging notes for visual "ripples" or sudden costume/set swaps. Ensure character reactions reflect the escalating confusion of a collapsing timeline and include one "grand grandfather paradox" moment.\n';
+}

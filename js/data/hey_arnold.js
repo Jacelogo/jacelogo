@@ -1,0 +1,11 @@
+export const HEY_ARNOLD = [
+  { id: 'arnold_shortman', name: "Arnold Shortman", avatar: "AS", desc: "The football-headed, optimistic protagonist; a calm, kind-hearted peacekeeper who always tries to find the good in people and solve their problems." },
+  { id: 'gerald_johanssen', name: "Gerald Johanssen", avatar: "GJ", desc: "Arnold's cool, urban-legend-loving best friend; charismatic, level-headed, and the keeper of neighborhood lore." },
+  { id: 'helga_pataki', name: "Helga G. Pataki", avatar: "HGP", desc: "The cynical, aggressive neighborhood bully who secretly harbors a deep, obsessive love for Arnold; poetic, dramatic, and prone to intense monologues addressed to her Arnold shrine." },
+  { id: 'phoebe_heyerdahl', name: "Phoebe Heyerdahl", avatar: "PH", desc: "Helga's brilliant, shy, and loyal best friend; high-achieving, polite, and often acts as Helga's moral support or technical assistant." },
+  { id: 'harold_berman', name: "Harold Berman", avatar: "HB", desc: "A large, initially intimidating bully with a soft, sensitive interior; food-obsessed, prone to temper tantrums, and deeply loyal to his friends." },
+  { id: 'stinky_peterson', name: "Stinky Peterson", avatar: "SP", desc: "A tall, lanky boy with a thick Southern drawl; modest, slightly pessimistic, and often provides dry, observational humor ('This really bites...')." },
+  { id: 'sid_heyarnold', name: "Sid", avatar: "SID", desc: "A paranoid boy with a long nose who always wears a green hat; obsessed with hygiene and urban myths, often jumping to wild conclusions." },
+  { id: 'grandpa_phil', name: "Grandpa Phil", avatar: "GP", desc: "Arnold's eccentric, storytelling grandfather; full of improbable wisdom and tall tales about his past, he provides a loving but chaotic home." },
+  { id: 'grandma_gertie', name: "Grandma Gertie (Pookie)", avatar: "GG", desc: "Arnold's wildly unpredictable, costume-loving grandmother; often lives in her own world of fantasy and adventure, speaking with theatrical enthusiasm." }
+];

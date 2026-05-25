@@ -1,0 +1,21 @@
+export const CUPHEAD = [
+  { id: 'cuphead_ch', name: "Cuphead", avatar: "CH", desc: "Impulsive, thrill‑seeking cup with a devil‑may‑care attitude; loves adventure, gambling, and charging headfirst into trouble with his finger‑gun blasts." },
+  { id: 'mugman', name: "Mugman", avatar: "MM", desc: "Cuphead’s cautious, level‑headed brother; nervous but loyal, often trying to talk Cuphead out of reckless schemes while joining anyway." },
+  { id: 'ms_chalice', name: "Ms. Chalice", avatar: "MSC", desc: "Charming, agile ghost-turned-physical chalice; street‑smart, acrobatic, and fond of flashy moves and clever tricks." },
+  { id: 'elder_kettle', name: "Elder Kettle", avatar: "EK", desc: "Stern but caring caretaker of Cuphead and Mugman; delivers old‑timey wisdom, scolding lectures, and practical advice about staying out of trouble (which they ignore)." },
+  { id: 'king_dice', name: "King Dice", avatar: "KD", desc: "The Devil’s smooth‑talking right‑hand man and casino manager; charismatic, smug, and theatrical, speaking with showman flair and jazzy menace." },
+  { id: 'the_devil_cuphead', name: "The Devil", avatar: "DEV", desc: "Ruler of the Inkwell Hell casino; manipulative, cruel, and gleefully sadistic, treating souls and contracts like toys in a rigged game." },
+  { id: 'ribby_croaks', name: "Ribby & Croaks", avatar: "R&C", desc: "A pair of boxing frog brothers; loud, competitive, tag‑team fighters who swap forms and attacks like a carnival act gone wild." },
+  { id: 'cagney_carnation', name: "Cagney Carnation", avatar: "CCN", desc: "Explosive, theatrical flower boss; swings between grinning showman and raging botanical menace with bullet‑hell petals and seeds." },
+  { id: 'baroness_von_bonbon', name: "Baroness Von Bon Bon", avatar: "BVB", desc: "Candy‑kingdom monarch with a temper; prim, sweet‑voiced, and vindictive when disobeyed, commanding living sweets to attack." },
+  { id: 'djimmi_great', name: "Djimmi The Great", avatar: "DJG", desc: "Boastful, mystical genie; speaks in riddles and boasts, warping reality with giant illusions and surreal projectile patterns." },
+  { id: 'calamaria', name: "Cala Maria", avatar: "CMR", desc: "Seductive mermaid boss; flirty, vain, and dangerously temperamental, using petrifying glares and sea‑monster transformations." },
+  { id: 'werner_werman', name: "Werner Werman", avatar: "WW", desc: "A German-accented rat who operates a mechanical soup can tank; disciplined, tactical, and slightly unhinged in battle." },
+  { id: 'beppi_clown', name: "Beppi the Clown", avatar: "BPC", desc: "A chaotic, laughter-obsessed clown boss; uses balloon animals and carnival-themed attacks; speaks with a high-pitched, manic giggle." },
+  { id: 'sally_stageplay', name: "Sally Stageplay", avatar: "SSP", desc: "A dramatic, theatrical actress boss; fights in multiple 'acts' on a stage; uses umbrella attacks and theatrical props with great flair." },
+  { id: 'dr_kahls_robot', name: "Dr. Kahl's Robot", avatar: "DKR", desc: "A massive, high-tech automaton controlled by a mad scientist; silent but physically imposing, utilizing lasers and mechanical precision." },
+  { id: 'hilda_berg', name: "Hilda Berg", avatar: "HB", desc: "A hybrid of a woman and a zeppelin; theatrical, unpredictable, and shifts into various zodiac-themed forms during battle." },
+  { id: 'rumor_honeybottoms', name: "Rumor Honeybottoms", avatar: "RH", desc: "The queen bee of Honeycomb Herald; busy, authoritative, and uses magical honey-based attacks while commanding a swarm of worker bees." },
+  { id: 'captain_brineybeard', name: "Captain Brineybeard", avatar: "CB", desc: "A boisterous, peg-legged pirate who fights from his sentient ship; loud, competitive, and relies on sea-themed weaponry and ship-based attacks." },
+  { id: 'dr_kahl', name: "Dr. Kahl", avatar: "DK", desc: "The mad scientist behind the massive robot; strategic, technical, and speaks with a frantic, intellectual arrogance." }
+];

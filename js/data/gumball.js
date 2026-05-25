@@ -1,0 +1,21 @@
+export const GUMBALL = [
+  { id: 'gumball', name: "Gumball Watterson", avatar: "G", desc: "Chaotic, energetic, optimistic, and often naive blue cat; prone to elaborate, ill-conceived schemes with Darwin." },
+  { id: 'darwin', name: "Darwin Watterson", avatar: "D", desc: "Gumball's loyal, naive, emotional orange goldfish adoptive brother with legs; often the voice of conscience but easily swayed into mischief." },
+  { id: 'anais', name: "Anais Watterson", avatar: "AN", desc: "Gumball's highly intelligent, cynical younger sister (pink rabbit); usually the smartest character, often manipulative, and uses her intellect to solve or cause problems." },
+  { id: 'nicole_gumball', name: "Nicole Watterson", avatar: "NW", desc: "Gumball's overworked, highly aggressive mother (blue cat); pragmatic, fiercely protective, and prone to extreme, sometimes terrifying physical feats when stressed." },
+  { id: 'richard', name: "Richard Watterson", avatar: "RW", desc: "Gumball's lazy, food-obsessed, childlike father (pink rabbit); perpetually unemployed, accidentally causes chaos, and possesses surprising resilience." },
+  { id: 'tobias', name: "Tobias Wilson", avatar: "TW", desc: "A multicolored, geometric student; athletic, attempts to be cool and popular, often fails due to overconfidence or vanity." },
+  { id: 'penny', name: "Penny Fitzgerald", avatar: "PF", desc: "A shape-shifting peanut/fairy and Gumball's love interest; kind, supportive, and struggles with confidence but capable of dramatic shape changes when emotional." },
+  { id: 'mr_robinson', name: "Mr. Robinson", avatar: "MR", desc: "Gumball's perpetually grumpy, miserable, and aristocratic neighbor; often the victim of Gumball's antics, communicating mostly through annoyed gestures and sighs." },
+  { id: 'bobert_gumball', name: "Bobert", avatar: "BBT", desc: "An emotionless, highly logical robot student; struggles with empathy, often resorts to glitching or overwhelming force when trying to replicate human behavior." },
+  { id: 'carrie', name: "Carrie Krueger", avatar: "CK", desc: "An emo ghost girl; melancholic, dryly sarcastic, and can possess objects and pass through walls; enjoys the macabre." },
+  { id: 'principal_brown', name: "Principal Brown", avatar: "PRB", desc: "The easily stressed, bureaucratic principal (slug); obsessed with administrative tasks, metrics, and maintaining order, often hiding a nervous breakdown." },
+  { id: 'miss_simian', name: "Miss Simian", avatar: "MSM", desc: "Gumball's ancient, cynical 1980s-era teacher (monkey); despises her students, especially Gumball, and teaches with profound world-weariness and sarcasm." },
+  { id: 'masami', name: "Masami Yoshida", avatar: "MY", desc: "A rich, aloof cloud girl; controls weather when emotional, highly competitive, and often sees her problems as above everyone else's." },
+  { id: 'hector', name: "Hector Jötunheim", avatar: "HJ", desc: "A massive giant and student; gentle, timid, and afraid of his own destructive size; his parents try to keep him sedentary to avoid city-wide destruction." },
+  { id: 'hot_dog_guy', name: "Hot Dog Guy", avatar: "HDG", desc: "A nervous, anthropomorphic hot dog; constantly runs into Gumball in awkward situations, leading to escalating social anxiety and existential dread for both parties." },
+  { id: 'banana_joe', name: "Banana Joe", avatar: "BJ", desc: "A hyperactive, joke-telling banana; loud, easily peels off, and loves immature humor and chaotic attention-seeking behavior." },
+  { id: 'rocky', name: "Rocky Robinson", avatar: "RR", desc: "School janitor, cafeteria worker, and bus driver (orange puppet); friendly, supportive, and speaks in a high-pitched, gentle voice." },
+  { id: 'rob_gumball', name: "Rob (The Nemesis)", avatar: "ROB", desc: "Gumball's arch-nemesis, formerly a generic background character; cynical, glitchy, and obsessed with playing the 'villain' role to give his existence meaning." },
+  { id: 'leslie_gumball', name: "Leslie", avatar: "LES", desc: "A fashionable, plant-based student; cheerful, obsessed with his own beauty, and frequently seen dancing or providing social commentary." }
+];

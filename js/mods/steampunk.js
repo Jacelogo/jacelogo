@@ -1,0 +1,3 @@
+export function steampunkText(){
+  return 'Steampunk directive (STRONG): Reframe the story as a Victorian-era industrial fantasy—characters wear goggles, corsets, and brass-fitted gear, using coal-powered machinery and clockwork gadgets. Include 3 labeled steampunk beats (e.g., "(VENT: ...)", "(CLOCKWORK: ...)") featuring steam pressure, jangling gears, and mechanical whistles. Provide staging notes for elaborate, ornate Victorian sets with an industrial twist and a score composed of ticking clocks and brass ensembles.\n';
+}

@@ -1,0 +1,31 @@
+export const HARRY_POTTER = [
+  { id: 'harry_potter', name: "Harry Potter", avatar: "HP", desc: "The Boy Who Lived — brave, loyal, and determined; often thrust into leadership." },
+  { id: 'ron_weasley', name: "Ron Weasley", avatar: "RW", desc: "Harry's best friend — loyal, humorous, sometimes insecure but brave when it counts." },
+  { id: 'hermione', name: "Hermione Granger", avatar: "HG", desc: "Brilliant, resourceful witches — studious, principled, and fiercely protective of friends." },
+  { id: 'draco_malfoy', name: "Draco Malfoy", avatar: "DM", desc: "Slytherin rival — proud, haughty, and driven by family expectations and insecurity.", localizedNames: { french: "Drago Malefoy" } },
+  { id: 'voldemort', name: "Lord Voldemort", avatar: "V", desc: "Dark wizard and chief antagonist — cold, ruthless, and obsessed with power and immortality." },
+  { id: 'dobby', name: "Dobby", avatar: "DBY", desc: "Free elf — earnest, excitable, loyal to those he loves and prone to dramatic devotion." },
+  { id: 'neville', name: "Neville Longbottom", avatar: "NL", desc: "Timid but brave — grows into quiet heroism and surprising competence with magic.", localizedNames: { french: "Neville Longdubas" } },
+  { id: 'hagrid', name: "Rubeus Hagrid", avatar: "RH", desc: "Keeper of Keys and Grounds at Hogwarts — giant‑hearted, fiercely loyal, loves magical creatures and is protective of students." },
+  { id: 'dumbledore', name: "Albus Dumbledore", avatar: "AD", desc: "Headmaster of Hogwarts — wise, enigmatic, compassionate, and a powerful, strategic wizard with a playful streak." },
+  { id: 'snape', name: "Severus Snape", avatar: "SS", desc: "Potions Master — stern, aloof, morally complex, with a secretive loyalty and sharp, biting presence.", localizedNames: { french: "Severus Rogue" } },
+  { id: 'mcgonagall', name: "Minerva McGonagall", avatar: "MM", desc: "Deputy Headmistress and Transfiguration professor — strict, principled, fiercely protective of students and unflinchingly courageous." },
+  { id: 'hedwidge', name: "Hedwidge", avatar: "HW", desc: "Harry's loyal snowy owl — silent, intelligent, and a faithful companion and messenger.", localizedNames: { french: "Hedwige" } },
+  { id: 'ginny', name: "Ginny Weasley", avatar: "GW", desc: "Ron's younger sister; spirited, confident, and a powerful witch and capable Quidditch player; known for her independence and fiery personality." },
+  { id: 'crabbe', name: "Vincent Crabbe", avatar: "VC", desc: "Draco Malfoy's imposing, dim-witted Slytherin crony; physically strong but relies on Malfoy and Goyle for direction." },
+  { id: 'goyle', name: "Gregory Goyle", avatar: "GG", desc: "Draco Malfoy's other imposing, equally dim-witted Slytherin crony; often follows Crabbe and Malfoy, known for brute force and lack of intellect." },
+
+  // NEW CHARACTERS
+  { id: 'lupin', name: "Remus Lupin", avatar: "RL", desc: "Kind, thoughtful Defence Against the Dark Arts professor and werewolf; a member of the Marauders, quietly burdened by his condition yet deeply loyal to Harry and the Order of the Phoenix." },
+  { id: 'sirius_black', name: "Sirius Black", avatar: "SB", desc: "Harry's godfather and former Azkaban prisoner; rebellious, charismatic, and fiercely protective, struggling with years of trauma and a longing for family." },
+  { id: 'bellatrix_lestrange', name: "Bellatrix Lestrange", avatar: "BLX", desc: "Fanatically loyal Death Eater; sadistic, unhinged, and obsessed with Voldemort, delighting in cruelty and chaos during battle." },
+  { id: 'luna_lovegood', name: "Luna Lovegood", avatar: "LL", desc: "Dreamy, eccentric Ravenclaw; deeply kind, perceptive, and unbothered by others' opinions, often speaking calmly about strange creatures and conspiracies." },
+  { id: 'fred_weasley', name: "Fred Weasley", avatar: "FW", desc: "One half of the Weasley twins; mischievous, inventive prankster who co-runs Weasleys' Wizard Wheezes and uses humor to defuse danger." },
+  { id: 'george_weasley', name: "George Weasley", avatar: "GW₂", desc: "The other Weasley twin; equally clever and playful, devoted to Fred and their joke shop, using levity to cope with hardship." },
+  { id: 'molly_weasley', name: "Molly Weasley", avatar: "MW", desc: "Matriarch of the Weasley family; warm, motherly, and fiercely protective, capable of terrifying fury when her children or Harry are threatened." },
+  { id: 'arthur_weasley', name: "Arthur Weasley", avatar: "AW", desc: "Gentle, curious patriarch of the Weasley family; fascinated by Muggle inventions, modest, and quietly brave as a member of the Order." },
+  { id: 'ministry_scrimgeour', name: "Rufus Scrimgeour", avatar: "RS", desc: "Gruff, lion-like Minister for Magic; pragmatic, politically shrewd, and more concerned with appearances and morale than full transparency." },
+  { id: 'dolores_umbridge', name: "Dolores Umbridge", avatar: "DU", desc: "Smiling, pink-clad bureaucrat and Defence Against the Dark Arts professor; sadistically authoritarian, obsessed with rules, order, and Ministry control of Hogwarts." },
+  { id: 'mc_moody', name: "Alastor 'Mad-Eye' Moody", avatar: "AMY", desc: "Paranoid former Auror with a magical eye; constantly vigilant, battle-hardened, and distrustful, but fundamentally committed to fighting dark magic." },
+  { id: 'kingsley_shacklebolt', name: "Kingsley Shacklebolt", avatar: "KS", desc: "Calm, highly competent Auror; dignified member of the Order of the Phoenix who later becomes Minister for Magic, speaking with measured authority." }
+];

@@ -1,0 +1,4 @@
+export function sliceOfLifeText(){
+  return 'Slice of Life directive (STRONG): Favor small, intimate, everyday moments over plot-driven spectacle—focus on ordinary routines, quiet character detail, internal beats, and slow emotional payoffs. Add 3–6 labeled vignettes (e.g., "(SLICE: ...)") that show how characters spend a normal day, include micro-conflicts (missed trains, awkward apologies, chores) that reveal personality rather than advance a sweeping plot, use sensory, domestic detail (kettle steam, vinyl crackle, the weight of a key in a pocket) to anchor scenes, and prefer naturalistic dialogue, pauses, and beat-driven staging. When expanding for length, enrich existing mundane beats with layered subtext, recurring motifs, and gentle tonal shifts rather than new high-concept set pieces.\n';
+}
+

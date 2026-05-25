@@ -1,0 +1,4 @@
+// New modifier: Subplot directive
+export function subplotText(){
+  return 'Subplot directive: Introduce a coherent secondary thread tied to the main plot—limit to 1–2 scenes that complement the main arc, involve 1–3 selected characters, and resolve or pay off alongside the main story. Provide 3 labeled subplot beats (e.g., \"(SUBPLOT: ...)\") that escalate in stakes, suggest staging notes for integrating subplot reveals without derailing the main timeline, and ensure the subplot thematically mirrors or contrasts the principal conflict. Keep the subplot small, narratively supportive, and avoid adding independent, long-running arcs.\\n';
+}

@@ -1,0 +1,4 @@
+export function badEndingText(){
+  return 'Bad Ending directive (STRONG): This modifier ONLY affects the FINAL SCENES and ENDING of the script after the main plot is already resolved. Do NOT change the core story, acts, or prior victories—only rewrite or extend the last scene(s) so that the resolution leans toward significant loss, failure, or moral compromise. Keep all earlier events intact, but reframe the outcome so the core conflict ends bleakly or with a heavy cost. Add 1–2 labeled bad-ending beats near the end (e.g., "(BAD: ...)" immediately before the final FADE OUT / THE END) that escalate hopelessness or consequence, with staging and sound cues to sell the tone (long takes, low registers, oppressive SFX). Ensure the ending feels intentional and narratively earned rather than like an unfinished draft.\n';
+}
+

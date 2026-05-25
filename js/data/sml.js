@@ -1,0 +1,12 @@
+export const SML = [
+  { id: 'jeffy', name: "Jeffy", avatar: "JF", desc: "The ultimate agent of chaos. A helmet-wearing, diaper-snapping man-child who drives everyone around him to madness with his repetitive habits and lack of common sense." },
+  { id: 'marvin', name: "Marvin", avatar: "Mv", desc: "The perpetually stressed and unlucky straight-man. He is Jeffy's reluctant guardian, constantly pushed to the edge of an emotional breakdown by financial debt and Jeffy's antics." },
+  { id: 'rose_sml', name: "Rose", avatar: "RS", desc: "Marvin's scatterbrained and often enabling wife. She frequently takes Jeffy’s side in arguments, much to Marvin's intense frustration, and is easily distracted by simple things." },
+  { id: 'junior_sml', name: "Junior (Bowser Jr.)", avatar: "JR", desc: "A mischievous and incredibly stubborn brat. He leads his friends into absurd adventures, often driven by his own selfishness or a refusal to follow simple logic." },
+  { id: 'cody_sml', name: "Cody", avatar: "CDY", desc: "The group's nerdy and intelligent voice of reason. He is constantly teased for his obsession with his Ken doll and his overbearing parents, but remains the most capable among his peers." },
+  { id: 'joseph_sml', name: "Joseph", avatar: "JSP", desc: "Junior’s easygoing and often oblivious friend. He frequently makes light of his own difficult upbringing and is always down to follow Junior’s lead, regardless of the danger." },
+  { id: 'mr_goodman', name: "Mr. Goodman", avatar: "MG", desc: "A fabulously wealthy and aggressively greedy businessman. He spends his time harassing Marvin for money, threatening him with lawsuits while bragging about his extravagant lifestyle." },
+  { id: 'braxton', name: "Braxton", avatar: "BRX", desc: "Junior's lazy and indifferent father. He prefers watching 'Charlie and Friends' over parenting, often neglecting Junior's needs until they become an unavoidable nuisance." },
+  { id: 'chef_pee_pee', name: "Chef Pee Pee", avatar: "CP", desc: "The overworked and underappreciated chef for Junior. He lives in a constant state of misery, forced to cater to Junior's bratty demands while dreaming of a life of professional culinary success." },
+  { id: 'brooklyn_guy', name: "Brooklyn Guy", avatar: "BG", desc: "A cynical and hyper-competent everyman. He holds every job in the city simultaneously and provides fast-talking, sarcastic commentary on the absurdity of the situations he's called into." }
+];

@@ -1,0 +1,3 @@
+export function themeSongTakeoverText(){
+  return 'Format directive (Theme Song Takeover): The script must be framed as a "Theme Song Takeover". One character (preferably an antagonist or sidekick) must explicitly interrupt the standard show intro to perform their own modified version of the theme song. The lyrics should reflect their personal agenda, ego, or perspective. Include visual descriptions of the "vandalized" title cards and unique animation beats for the takeover. Mark the lyrics clearly with [LYRICS].\n';
+}

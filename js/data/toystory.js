@@ -1,0 +1,22 @@
+export const TOY_STORY = [
+  { id: 'woody', name: "Sheriff Woody", avatar: "W", desc: "Loyal cowboy leader — protective, earnest, and values friendship above all." },
+  { id: 'buzz', name: "Buzz Lightyear", avatar: "B", desc: "Space Ranger action figure — confident, heroic, and learning humility and teamwork.", localizedNames: { french: "Buzz L'Éclair" } },
+  { id: 'bo_peep', name: "Bo Peep", avatar: "BP", desc: "Shepherdess porcelain figure — kind, clever, quietly brave, and resourceful." },
+  { id: 'mr_potato_head', name: "Mr. Potato Head", avatar: "MP", desc: "Grumpy but caring spud — sarcastic, practical, and a dependable friend.", localizedNames: { french: "Mr. Patate" } },
+  { id: 'jessie_ts', name: "Jessie", avatar: "J", desc: "Energetic cowgirl — fearless, optimistic, and fiercely loyal." },
+  { id: 'andy', name: "Andy", avatar: "A", desc: "Toy owner and imaginative boy — kind, nostalgic, and central to the toys' world." },
+  { id: 'rex', name: "Rex", avatar: "R", desc: "Anxious plastic T-rex — big-hearted, nervous, and lovable." },
+  { id: 'hamm', name: "Hamm", avatar: "H", desc: "Wry piggy bank — clever, dry-humored, and pragmatic." },
+  { id: 'slinky', name: "Slinky Dog", avatar: "SD", desc: "Stretchy dachshund toy — loyal, easygoing, and always supportive.", localizedNames: { french: "Zigzag le chien" } },
+  { id: 'bullseye', name: "Bullseye", avatar: "BY", desc: "Woody's faithful horse — eager, expressive, and unconditionally devoted.", localizedNames: { french: "Pile-Poil" } },
+  { id: 'aliens', name: "Little Green Aliens", avatar: "LG", desc: "Wide-eyed, cultishly devoted squeaky trio — innocent, reverent, and comical.", localizedNames: { french: "Les Petits Hommes Verts" } },
+  { id: 'lotso', name: "Lotso Huggin' Bear", avatar: "LOT", desc: "A large, fluffy pink teddy bear; initially appears kindly and wise, but is revealed to be a cynical, bitter, and authoritarian leader of Sunnyside Daycare." },
+  { id: 'ken', name: "Ken", avatar: "KEN", desc: "A self-absorbed, fashionable doll; obsessed with clothes and accessories, prone to dramatic poses and flirtatious banter." },
+  { id: 'trixie', name: "Trixie", avatar: "TRX", desc: "A blue Triceratops toy; enthusiastic, loves role-playing (especially as a dinosaur), and enjoys online gaming with Rex." },
+  { id: 'dolly', name: "Dolly", avatar: "DLY", desc: "A purple ragdoll; pragmatic, supportive, and often serves as the voice of reason among the female toys." },
+  { id: 'forky_ts', name: "Forky", avatar: "FKY", desc: "A sentient spork made from trash; prone to existential crises, constantly tries to throw himself away, and speaks with nervous, innocent confusion." },
+  { id: 'gabby_gabby', name: "Gabby Gabby", avatar: "GG", desc: "A vintage pull-string doll from an antique shop; initially appears manipulative and sinister but is driven by a deep desire to be loved by a child." },
+  { id: 'duke_caboom', name: "Duke Caboom", avatar: "DCB", desc: "A Canadian stuntman action figure; overly dramatic, obsessed with his own 'failures', and prone to striking poses ('Yes I can!')." },
+  { id: 'bunny_ducky', name: "Bunny & Ducky", avatar: "B&D", desc: "A pair of sharp-tongued, aggressive carnival plushies; they act as a single unit, frequently coming up with 'plush rush' attack plans." },
+  { id: 'buttercup_ts', name: "Buttercup", avatar: "BTC", desc: "A sarcastic unicorn toy; speaks with a surprisingly deep, dry voice and offers blunt, often cynical observations." }
+];

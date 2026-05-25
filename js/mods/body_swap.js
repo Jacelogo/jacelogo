@@ -1,0 +1,3 @@
+export function bodySwapText(){
+  return 'Body Swap directive (STRONG): At a chosen mid-episode beat, two or more selected characters must switch bodies/consciousness—explicitly state who swapped with whom. The affected characters must adopt the speech patterns, quirks, and specific goals of their new identity while trapped in the wrong physical form. Include 3 labeled swap beats (e.g., "(SWAP-REACTION: ...)", "(IDENTITY-CRISIS: ...)") showing confusion and eventual adaptation. Provide staging cues for mismatched mannerisms and overlapping voices, and ensure the resolution of the swap is a key plot point.\n';
+}

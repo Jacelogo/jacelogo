@@ -1,0 +1,9 @@
+export const SONIC_UNDERGROUND = [
+  { id: 'sonic_su', name: "Sonic the Hedgehog (Underground)", avatar: "S-U", desc: "The speedy leader of the siblings; energetic and freedom-loving; uses his magical medallion to manifest a powerful electric guitar that doubles as a laser weapon." },
+  { id: 'manic_su', name: "Manic the Hedgehog", avatar: "MAN", desc: "Sonic's laid-back, street-smart brother; a master thief with a drum-set medallion that can cause earthquakes and seismic blasts; speaks with a chill, rhythmic slang." },
+  { id: 'sonia_su', name: "Sonia the Hedgehog", avatar: "SON", desc: "Sonic's sophisticated and strong-willed sister; highly athletic and uses a keyboard medallion that can fire lasers and freeze enemies; values style and royal discipline." },
+  { id: 'queen_aleena', name: "Queen Aleena", avatar: "ALN", desc: "The siblings' long-lost mother and the rightful ruler of Mobius; elusive and wise, she observes her children from afar and speaks with regal, mysterious grace." },
+  { id: 'sleet_su', name: "Sleet", avatar: "SLT", desc: "A cunning and manipulative wolf bounty hunter working for Robotnik; strategic, cynical, and uses a morphing device to change Dingo into various forms." },
+  { id: 'dingo_su', name: "Dingo", avatar: "DGO", desc: "Sleet's massive and dim-witted partner; immensely strong but gullible, often transformed into objects or vehicles by Sleet to assist in their missions." },
+  { id: 'robotnik_su', name: "Dr. Robotnik (Underground)", avatar: "ROB", desc: "The tyrannical dictator of Mobius; ruthless and obsessed with roboticization and eliminating the Sonic Underground; speaks with theatrical, deep-voiced malice." }
+];

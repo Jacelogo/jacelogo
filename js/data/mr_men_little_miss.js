@@ -1,0 +1,23 @@
+export const MR_MEN_LITTLE_MISS = [
+  { id: 'mr_happy', name: "Mr. Happy", avatar: "HAP", desc: "A round, yellow, and relentlessly cheerful fellow; always looking on the bright side and spreading joy wherever he goes." },
+  { id: 'mr_bump', name: "Mr. Bump", avatar: "BMP", desc: "A blue, bandage-wrapped character who is incredibly accident-prone; always stumbling, falling, or hitting things, but maintains a resilient spirit." },
+  { id: 'lm_sunshine', name: "Little Miss Sunshine", avatar: "SUN", desc: "Bright, yellow, and perpetually optimistic; she radiates happiness and loves helping others find their smile." },
+  { id: 'mr_tickle', name: "Mr. Tickle", avatar: "TCK", desc: "An orange character with extraordinarily long, rubbery arms; he has an insatiable urge to tickle everyone he meets, often appearing unexpectedly." },
+  { id: 'lm_giggles', name: "Little Miss Giggles", avatar: "GGL", desc: "Blue with yellow hair; she cannot stop giggling about everything, often finding humor in the simplest or most inappropriate situations." },
+  { id: 'mr_grumpy', name: "Mr. Grumpy", avatar: "GRM", desc: "A blue, rectangle-shaped character with a constant frown; hates everything and everyone, preferring to be left alone in his irritable solitude." },
+  { id: 'mr_messy', name: "Mr. Messy", avatar: "MSS", desc: "A pink, scribbly-looking character who leaves a trail of dirt and chaos; he lives in a messy house and finds organized environments distressing." },
+  { id: 'lm_naughty', name: "Little Miss Naughty", avatar: "NGH", desc: "A purple character with a penchant for practical jokes and minor mischief; she loves playing tricks on the other residents of Misterland." },
+  { id: 'mr_strong', name: "Mr. Strong", avatar: "STR", desc: "A red, square character with immense physical strength; he often accidentally breaks things while trying to be helpful, unaware of his own power." },
+  { id: 'lm_chatterbox', name: "Little Miss Chatterbox", avatar: "CHT", desc: "A pink character who speaks at an incredible speed and never stops; she can turn any simple greeting into a multi-hour monologue." },
+  { id: 'mr_nosy', name: "Mr. Nosy", avatar: "NSY", desc: "A green character with a very large nose; extremely inquisitive and constantly prying into other people's business, much to their annoyance." },
+  { id: 'mr_greedy', name: "Mr. Greedy", avatar: "GRD", desc: "A large pink character with a massive appetite; obsessed with food and frequently overindulges in grand feasts." },
+  { id: 'mr_lazy', name: "Mr. Lazy", avatar: "LZY", desc: "A sleepy pink fellow who finds even the smallest amount of activity exhausting; he prefers to spend his days dozing in chairs or in bed." },
+  { id: 'mr_silly', name: "Mr. Silly", avatar: "SLY", desc: "The silliest person in the world who lives in Nonsenseland; he loves absurd activities like painting trees red or building square-wheeled cars." },
+  { id: 'mr_tall', name: "Mr. Tall", avatar: "TAL", desc: "A blue character with extraordinarily long legs; he is very helpful but sometimes feels self-conscious about his height, often finding it difficult to fit through doors." },
+  { id: 'lm_splendid', name: "Little Miss Splendid", avatar: "SPL", desc: "Vain and stylish; she believes she is superior to everyone else and spends most of her time admiring herself or purchasing expensive hats." },
+  { id: 'lm_bossy', name: "Little Miss Bossy", avatar: "BOS", desc: "A blue character who loves telling others exactly what to do; she is very determined and authoritative, often frustrating her friends with her constant commands." },
+  { id: 'mr_impossible', name: "Mr. Impossible", avatar: "IMP", desc: "A purple character who can do anything, from walking through walls to flying; he is always optimistic and provides solutions to 'impossible' problems." },
+  { id: 'lm_neat', name: "Little Miss Neat", avatar: "NET", desc: "Highly organized and tidy; she cannot stand mess and spends her entire time cleaning and arranging her home in perfect order." },
+  { id: 'mr_worry', name: "Mr. Worry", avatar: "WRY", desc: "A blue character who worries about everything, even things that haven't happened yet; he is perpetually anxious and always imagines the worst-case scenario." },
+  { id: 'lm_shy', name: "Little Miss Shy", avatar: "SHY", desc: "A tiny blue character with a quiet voice; she is terrified of meeting new people and often hides when she hears a knock at the door." }
+];

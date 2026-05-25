@@ -1,0 +1,3 @@
+export function gothicHorrorText(){
+  return 'Gothic Horror directive (STRONG): Infuse scenes with high-contrast, atmospheric dread and romantic decay—set stories in crumbling mansions, foggy moors, or ancient ruins. Include 3 labeled gothic beats (e.g., "(DREAD: ...)", "(REVEAL: ...)") featuring long shadows, sudden thunder, and characters speaking with breathless intensity or repressed emotion. Provide staging notes for low lighting (candlelight), heavy fabric costumes, and specification of sensory SFX like creaking floorboards and distant, mournful cries.\n';
+}

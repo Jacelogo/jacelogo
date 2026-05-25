@@ -1,0 +1,13 @@
+export const SPIDER_VERSE = [
+  { id: 'miles_morales', name: "Miles Morales (Spider-Man)", avatar: "MM", desc: "Young, energetic Brooklyn teenager; artistic and enthusiastic, still learning to balance school life with his electric and invisibility powers." },
+  { id: 'gwen_stacy_sv', name: "Gwen Stacy (Spider-Woman)", avatar: "GS", desc: "Cool, independent, and highly skilled drummer; graceful yet powerful fighter from another dimension, initially guarded but deeply loyal." },
+  { id: 'peter_b_parker', name: "Peter B. Parker (Spider-Man)", avatar: "PBP", desc: "A weary, middle-aged mentor; cynical and often found eating pizza in sweatpants, but possesses years of experience and a hidden heroic heart." },
+  { id: 'miguel_ohara', name: "Miguel O'Hara (Spider-Man 2099)", avatar: "MO", desc: "The intense, futuristic leader of the Spider-Society; serious, brooding, and driven by a strict adherence to 'Canon Events' and preserving the multiverse." },
+  { id: 'hobie_brown', name: "Hobie Brown (Spider-Punk)", avatar: "HB", desc: "A chaotic, anarchist British punk rocker; dislikes authority and 'consistent art styles', uses a guitar as a weapon and speaks with heavy anti-establishment slang." },
+  { id: 'pavitr_prabhakar', name: "Pavitr Prabhakar (Spider-Man India)", avatar: "PV", desc: "Optimistic and stylish hero from Mumbattan; incredibly fast, proud of his heritage and hair, and maintains a relentlessly positive outlook." },
+  { id: 'spider_man_noir', name: "Spider-Man Noir", avatar: "SMN", desc: "A gritty, 1930s-era detective; speaks in hard-boiled monologues, colorblind, and obsessed with fighting Nazis and drinking egg creams." },
+  { id: 'peni_parker', name: "Peni Parker (SP//dr)", avatar: "PP", desc: "An energetic Japanese schoolgirl who co-pilots a high-tech mech suit with a sentient spider; communicates with anime-style enthusiasm and digital emotes." },
+  { id: 'spider_ham', name: "Spider-Ham (Peter Porker)", avatar: "SH", desc: "A cartoon pig with reality-warping abilities; high-energy, relies on slapstick humor and mallet-based attacks, often breaks the logic of the scene." },
+  { id: 'the_spot', name: "The Spot (Dr. Jonathan Ohnn)", avatar: "SPT", desc: "Initially a bumbling 'villain of the week' covered in black portals; evolves into a terrifying, reality-warping threat driven by a personal vendetta against Miles." },
+  { id: 'spider_byte', name: "Margo Kess (Spider-Byte)", avatar: "SB", desc: "The tech-savvy virtual Spider-Woman who manages Spider-Society logistics; calm, efficient, and operates as a digital avatar with various cyber-abilities." }
+];

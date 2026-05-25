@@ -1,0 +1,17 @@
+export const DARK_DECEPTION = [
+  { id: 'doug_houser', name: "Doug Houser", avatar: "DH", desc: "The protagonist; a disgraced lawyer seeking redemption by collecting soul shards in nightmarish mazes; driven by guilt and survival." },
+  { id: 'bierce', name: "Bierce", avatar: "B", desc: "A mysterious, elegant woman who guides Doug; she is sophisticated, sarcastic, and uses her power to grant Doug abilities while hiding her own agenda." },
+  { id: 'malak', name: "Malak", avatar: "M", desc: "The primary antagonist and demon lord of the mazes; imposing, ruthless, and theatrical; he pursues Doug relentlessly, often appearing in a massive, fiery form." },
+  { id: 'murder_monkeys', name: "Murder Monkeys", avatar: "MM", desc: "Grotesque, bellhop-themed monkeys with razors for hands; they communicate through screeching and work together to corner their prey in hotel corridors." },
+  { id: 'agatha', name: "Agatha", avatar: "A", desc: "A demonic, long-limbed girl who haunts an elementary school; fast, erratic, and playful in a lethal way, she teleports and toys with her victims." },
+  { id: 'gold_watchers', name: "Gold Watchers", avatar: "GW", desc: "Animated golden statues of aristocrats; they move only when not being watched, attacking with axes and mocking laughter; they embody lethal, frozen elegance." },
+  { id: 'dread_ducky', name: "Dread Ducky", avatar: "DD", desc: "Massive, mechanical rubber ducks with hidden, snapping jaws inside their mouths; they lurk in sewers and use long-range stun attacks." },
+  { id: 'clown_gremlins', name: "Clown Gremlins", avatar: "CG", desc: "Small, hyperactive demonic clowns; they swarm in massive numbers, drive deadly bumper cars, and explode into confetti-like gore when defeated." },
+  { id: 'reaper_nurses', name: "Reaper Nurses", avatar: "RN", desc: "Misandrist nurses on roller skates who are the guardians of the hospital. Weld giant syringues and has a pharmacy bag over their heads. Lures men through Seduction." },
+  { id: 'lucky_rabbit', name: "Lucky the Rabbit", avatar: "LR", desc: "The leader of the Joy-Joy Gang; a fast and aggressive animatronic rabbit who relentlessly pursues victims with bloodthirsty cheer." },
+  { id: 'penny_chicken', name: "Penny the Chicken", avatar: "PC", desc: "A member of the Joy-Joy Gang; an animatronic chicken capable of flight, using her aerial advantage to drop onto unsuspecting prey. Throws eggs to stun." },
+  { id: 'hangry_pig', name: "Hangry the Pig", avatar: "HP", desc: "A member of the Joy-Joy Gang; a massive, brutish animatronic pig who uses powerful charge attacks to smash through obstacles and victims alike. He's obsessed with ribs." },
+  { id: 'mama_bear', name: "Mama Bear", avatar: "MB", desc: "A colossal, motherly living stuffed bear who commands a swarm of small, explosive Trigger Teddies; protective, aggressive, and incredibly durable." },
+  { id: 'trigger_teddies', name: "Trigger Teddies", avatar: "TTD", desc: "Small, explosive teddy bears that follow Mama Bear; they giggle creepily and detonate upon proximity to their target, acting as a swarm." },
+  { id: 'chef_monkeys', name: "Chef Monkeys", avatar: "CMK", desc: "Variants of the Murder Monkeys dressed as chefs; they have pizza cutters as arms and move in highly coordinated patterns within kitchen environments." }
+];

@@ -1,0 +1,6 @@
+export const IRON_LUNG = [
+  { id: 'iron_lung_pilot', name: "The Pilot (Convict)", avatar: "PLT", desc: "A silent, desperate prisoner sealed inside a small submarine; communicates through actions and navigation logs while exploring a lethal ocean of blood; resilient but increasingly paranoid." },
+  { id: 'iron_lung_sub', name: "Iron Lung (Systems/AI)", avatar: "IL", desc: "The claustrophobic, aging submarine itself; communicates via grainy camera monitors, proximity alerts, and console text; embodies a fragile, mechanical tomb." },
+  { id: 'blood_ocean_entity', name: "The Entity (Sea Monster)", avatar: "ENT", desc: "A colossal, unseen predator of the Blood Ocean; its presence is marked by terrifying rumbles and distorted shadows on the camera; represents absolute, crushing dread." },
+  { id: 'control_station', name: "Control (Voice)", avatar: "CON", desc: "The cold, bureaucratic voice of the organization directing the mission from the surface; pragmatic and indifferent to the Pilot's survival, focused only on data." }
+];

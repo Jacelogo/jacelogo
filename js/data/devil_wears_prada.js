@@ -1,0 +1,7 @@
+export const DEVIL_WEARS_PRADA = [
+  { id: 'miranda_priestly', name: "Miranda Priestly", avatar: "MP", desc: "The formidable, icy editor-in-chief of Runway magazine; demanding, perfectionistic, and speaks with a terrifyingly calm, quiet authority; known for her dismissive 'That's all.'" },
+  { id: 'andy_sachs', name: "Andrea 'Andy' Sachs", avatar: "AS", desc: "A smart, sensible journalism graduate who becomes Miranda's second assistant; initially dismissive of fashion, she becomes increasingly stylish and caught up in the high-pressure world." },
+  { id: 'emily_charlton', name: "Emily Charlton", avatar: "EC", desc: "Miranda's senior assistant; sharp-tongued, fashion-obsessed, and chronically stressed about her job and her health; fiercely competitive and prone to dramatic panic." },
+  { id: 'nigel_kipling', name: "Nigel Kipling", avatar: "NK", desc: "Runway's talented art director and Andy's mentor; sophisticated, witty, and deeply loyal to Miranda, despite the personal cost." },
+  { id: 'christian_thompson', name: "Christian Thompson", avatar: "CT", desc: "A charming, well-connected writer Andy meets; suave, slightly arrogant, and represents the tempting allure of the industry's social perks." }
+];

@@ -1,0 +1,3 @@
+export function narrativeGlitchText(){
+  return 'Narrative Glitching directive (STRONG): Introduce repeating dialogue, looped scenes, temporal resets, and subtle continuity errors that suggest a corrupted simulation—label glitch beats with "(GLITCH: ...)" and looping sections with "(LOOP: ...)", include 4–6 example glitch fragments (repeated lines, desynced ambient sound, mismatched props), provide guidance for making glitches escalate (from small repetition to full scene resets), suggest how characters might notice or rationalize inconsistencies (fragmented memory, deja vu, corrupted UI overlays), and offer staging/camera notes for glitch effects (jump cuts, audio stutters, visual noise, sudden color shifts) while preserving readable screenplay format.\n';
+}

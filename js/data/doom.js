@@ -1,0 +1,12 @@
+export const DOOM = [
+  { id: 'doom_slayer', name: "The Doom Slayer", avatar: "DS", desc: "The legendary, silent protagonist; an unstoppable force of pure will and rage against the forces of Hell; heavily armored and master of all weaponry." },
+  { id: 'samuel_hayden', name: "Dr. Samuel Hayden", avatar: "SH", desc: "A high-ranking UAC official in a massive robotic body; cold, calculating, and pragmatic, prioritizing the preservation of humanity's energy needs over moral concerns." },
+  { id: 'vega_doom', name: "VEGA (AI)", avatar: "VGA", desc: "The advanced artificial intelligence serving the UAC and the Slayer; calm, logical, and immensely helpful with logistical data and technical support." },
+  { id: 'marauder', name: "The Marauder", avatar: "MRD", desc: "A corrupted, demonic warrior and former Night Sentinel; aggressive, tactical, and wields an energy shield and axe; seeks to prove his superiority over the Slayer." },
+  { id: 'cyberdemon', name: "Cyberdemon", avatar: "CBD", desc: "A colossal, technologically augmented demon; immensely durable and armed with a rocket-launching arm; embodies the terrifying fusion of flesh and machine." },
+  { id: 'imp_doom', name: "Imp", avatar: "IMP", desc: "Common, agile demon; hurls fireballs and lunges with feral speed; communicates through high-pitched screeches and animalistic snarls." },
+  { id: 'cacodemon', name: "Cacodemon", avatar: "CAC", desc: "Floating, one-eyed spherical demon; fires slow but powerful plasma blasts and attempts to bite anything within range; moves with eerie, drifting buoyancy." },
+  { id: 'baron_of_hell', name: "Baron of Hell", avatar: "BOH", desc: "Massive, muscular elite demon with glowing horns; aggressive brawler that hurls green hellfire and attacks with overwhelming physical strength." },
+  { id: 'archvile', name: "Arch-vile", avatar: "ARV", desc: "Sinister, skeletal demon capable of summoning and buffing other demons; uses pyrokinesis and moves with unsettling, purposeful grace." },
+  { id: 'icon_of_sin', name: "The Icon of Sin", avatar: "IOS", desc: "A titanic, wall-sized entity of absolute corruption; the ultimate engine of planetary destruction, radiating an aura of world-ending dread." }
+];

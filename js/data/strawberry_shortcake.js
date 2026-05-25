@@ -1,0 +1,10 @@
+export const STRAWBERRY_SHORTCAKE_80S = [
+  { id: 'strawberry_shortcake_80s', name: "Strawberry Shortcake", avatar: "SS", desc: "The kind and optimistic leader of Strawberryland; hospitable, compassionate, and always ready to help a friend; loves baking and sharing treats." },
+  { id: 'huckleberry_pie', name: "Huckleberry Pie", avatar: "HBP", desc: "Strawberry's adventurous and slightly clumsy friend who lives in a large huckleberry; loves fishing and the outdoors." },
+  { id: 'blueberry_muffin_80s', name: "Blueberry Muffin", avatar: "BBM", desc: "Strawberry's smart and slightly bookish friend; meticulous and focused, often seen with a book and a logical approach to problems." },
+  { id: 'apple_dumplin', name: "Apple Dumplin'", avatar: "APD", desc: "Strawberry's sweet and innocent younger friend; speaks in simple, childlike terms and is always eager to participate in games." },
+  { id: 'custard_cat', name: "Custard (Cat)", avatar: "CST", desc: "Strawberry's snarky and somewhat cynical pink cat; provides dry commentary but is ultimately loyal and affectionate toward her owner." },
+  { id: 'pupcake_dog', name: "Pupcake (Dog)", avatar: "PUP", desc: "Strawberry's energetic and playful dog; communicates through enthusiastic barks and is always ready for a physical game." },
+  { id: 'peculiar_pie_man', name: "The Peculiar Purple Pie Man", avatar: "PPM", desc: "The primary antagonist from Porcupine Peak; theatrical, arrogant, and constantly schemes to steal the berries of Strawberryland to make his own pies; known for his rhythmic chant ('Yah-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta, give me some pie!')." },
+  { id: 'sour_grapes', name: "Sour Grapes", avatar: "SGR", desc: "The Pie Man's grumpy and often reluctant partner; speaks with a raspy, whiny voice and is frequently frustrated by the Pie Man's theatrical failures." }
+];

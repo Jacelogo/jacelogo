@@ -1,0 +1,9 @@
+export function festivityText(festivity = ''){
+  if(!festivity) return 'Festivity directive: Lightly infuse scenes with seasonal decorations, motifs, and related beats appropriate to the chosen festivity; keep plot mechanics unaffected but use festivity as mood/props. Label festivity beats with "(FEST: ...)" and include 3 scene-specific ideas for using the festivity in staging, costumes, music/Jingle cues, and low-budget practical effects.\n';
+  // Special-case: Multifandom Script Generator Anniversary
+  if (String(festivity).toLowerCase().includes('multifandom') || String(festivity).toLowerCase().includes('anniversary')) {
+    return `Festivity directive (Multifandom Anniversary): Celebrate the anniversary of Multifandom Studio Ultimate 4.0 within the script—add subtle easter-egg callbacks to the tool (UI mockups, archived drafts, a "version bump" gag), weave celebration beats (balloons, a small in-world awards ceremony, a retro slideshow of past episodes), and include at least 2 moments where characters comment on or interact with meta-devices referencing "the Studio" without breaking the main plot. Label anniversary-specific beats with "(FEST: ANNIV ...)", provide 3 scene ideas (e.g., an in-world ribbon-cutting, a toast that reveals a secret, a montage of failed drafts turned triumphs), and suggest low-budget staging: projected slides, homemade banners, and a lo-fi jingle that can be sung or hummed by background characters. Keep these touches optional and mood-enhancing—do not let the anniversary replace core story mechanics.\n`;
+  }
+  const note = `Festivity directive (${festivity}): Weave ${festivity}-specific imagery and beats through the script—decorate sets, add holiday music cues, festival-specific props/costumes, themed jokes/rituals, and at least 2 moments where the festivity shapes character choices without replacing core plot mechanics. Label related beats with "(FEST: ...)".\n`;
+  return note;
+}

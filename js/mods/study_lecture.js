@@ -1,0 +1,3 @@
+export function studyLectureText(){
+  return 'The Study Lecture directive (STRONG): Insert a scene where an older "authority" character (e.g., father, mentor, boss) delivers a long, cynical, and highly projecting lecture to a younger "pupil" character in a dimly lit study or office. The lecture must start with a simple moral or rule and rapidly descend into the lecturer\'s own bitter personal grievances, insecurities, and skewed worldviews. Label the beat with "(STUDY LECTURE: ...)", specify oppressive shadows in the staging, and include the younger character listening with wide-eyed, misunderstood earnestness.\n';
+}

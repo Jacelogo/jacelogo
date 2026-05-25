@@ -1,0 +1,13 @@
+export const SLENDYTUBBIES = [
+  { id: 'guardian_st', name: "The Guardian (White Tubby)", avatar: "GUA", desc: "The white-furred protagonist who monitored the Teletubbies; resilient, determined, and carries a flashlight to navigate the nightmare he failed to prevent." },
+  { id: 'tinky_winky_infected', name: "Tinky Winky (Infected)", avatar: "TWI", desc: "A colossal, mutated purple horror; silent, relentless chaser who screams with bone-chilling intensity when he spots his prey." },
+  { id: 'headless_dipsy', name: "Dipsy (Headless)", avatar: "DIP", desc: "The decapitated, green-furred stalker; wanders the ruins carrying its own head or wielding a chainsaw, moving with unnatural, jerking speed." },
+  { id: 'laa_laa_monster', name: "Laa-Laa (Monster)", avatar: "LAA", desc: "A mutated, skeletal yellow beast with long limbs and hollow eyes; hides in the shadows of the forest and attacks with savage, feral strikes." },
+  { id: 'po_infected', name: "Po (Infected/Phases)", avatar: "POI", desc: "The smallest but most dangerous; shifts through terrifying phases, from a spider-like crawler to a massive, fiery demon with blade-like appendages." },
+  { id: 'noo_noo_evil', name: "Noo-Noo (Mastermind)", avatar: "NOO", desc: "The cold, calculating vacuum cleaner who orchestrated the infection; speaks with a robotic, manipulative calm, viewing the mutation as a necessary evolution." },
+  { id: 'shadow_tubby', name: "Shadow Tubby", avatar: "SHA", desc: "A tall, pitch-black spectral entity; an omen of death that flickers in and out of reality, instilling pure dread in those who see him." },
+  { id: 'yeti_tubby', name: "Yeti Tubby", avatar: "YET", desc: "A massive, fur-covered brute residing in the frozen mountains; immensely strong and aggressive, utilizing the snowy environment to ambush intruders." },
+  { id: 'cave_tubby', name: "Cave Tubby", avatar: "CAV", desc: "A blind, pale-furred mutant with hypersensitive hearing; lurks in the darkness of the mines, attacking anyone who makes the slightest sound." },
+  { id: 'crawling_tubby', name: "Crawling Tubby", avatar: "CRA", desc: "A legless, tormented experiment that drags itself across the ground; emits pathetic whimpers that mask its sudden, violent lunges." },
+  { id: 'tinky_tank', name: "Tinky Tank", avatar: "TTK", desc: "The final, hulking evolution of Tinky Winky; a muscular, tank-like behemoth capable of crushing buildings and ignoring most weaponry." }
+];

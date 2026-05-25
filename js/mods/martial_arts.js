@@ -1,0 +1,3 @@
+export function martialArtsText(){
+  return 'Martial Arts directive (STRONG): Center choreography, physical training arcs, and combat logic—define the martial style(s), include 3–6 labeled fight/action beats with clear blocking and intent (mark with "(FIGHT: ...)", "(TRAIN: ...)", "(CHI: ...)"); provide step-by-step choreography parentheticals for key moves, camera coverage notes (wide for choreography, tight for impact), low-budget stunt alternatives and safety notes, and a training montage or escalation sequence that transforms characters\' skill and stakes. Prioritize realistic cause-effect in fights (fatigue, injuries, resource limits) and include at least one decisive duel with tactical payoff and a brief note on how to film it practically.';
+}

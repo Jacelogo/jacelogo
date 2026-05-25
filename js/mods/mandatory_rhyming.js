@@ -1,0 +1,3 @@
+export function mandatoryRhymingText(){
+  return 'Mandatory Rhyming directive (STRONG): ALL character dialogue MUST be written in rhyming verse (AABB or ABAB patterns preferred). If a character fails to rhyme, others must point it out as a linguistic "glitch" or "failure." Include 3 labeled rhythm beats (e.g., "(RHYME-FLOW: ...)") where characters engage in rapid-fire rhyming banter. Staging should emphasize a rhythmic, almost musical delivery of lines. Ensure the rhyme scheme stays consistent even during high-tension action or emotional scenes.\n';
+}

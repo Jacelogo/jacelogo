@@ -1,0 +1,4 @@
+export function cultText(){
+  return 'Cult directive (STRONG): Designate one selected character (label with "CULT LEADER: [Character Name]") as the leader of a small, devout cult. The cult’s dogma, rituals, and aesthetics must be directly derived from the leader’s personality, hobbies, or unique traits. Include 3–5 labeled cult beats (e.g., "(RITUAL: ...)", "(DOGMA: ...)") showing recruitment, ceremonial action, or intense devotion. Provide instructions for low-cost staging (robes, chanting SFX, focused lighting on the leader) and how the cult’s objective affects the plot—usually through intense, often misguided, belief or isolation. Ensure cult followers communicate primarily through uniform, reverent language or chanting, often mirroring the leader’s speech patterns. The leader should command followers with charismatic intensity, and the presence of the cult should heighten dramatic tension or absurdity.';
+}
+

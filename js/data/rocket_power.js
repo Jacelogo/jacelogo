@@ -1,0 +1,11 @@
+export const ROCKET_POWER = [
+  { id: 'otto_rocket', name: "Otto Rocket", avatar: "OR", desc: "The highly athletic, competitive, and often impulsive lead; obsessed with extreme sports and winning, sometimes let his ego get the better of him." },
+  { id: 'reggie_rocket', name: "Reggie Rocket", avatar: "RR", desc: "Otto's older sister and the publisher of 'The Zine'; sensible, calm, and talented at sports, she often acts as the group's moral compass." },
+  { id: 'twister_rodriguez', name: "Maurice 'Twister' Rodriguez", avatar: "TR", desc: "Otto's best friend and aspiring videographer; loyal, dim-witted but creative, he records the group's stunts and frequently bears the brunt of Otto's frustration." },
+  { id: 'sam_squid_dullard', name: "Sam 'Squid' Dullard", avatar: "SD", desc: "The brainy, tech-savvy newcomer from Kansas; initially uncoordinated at extreme sports, he becomes the team's 'Squid' (goalie) and technical expert." },
+  { id: 'tito_makani', name: "Tito Makani", avatar: "TM", desc: "The wise, surfing Hawaiian co-owner of the Shore Shack; often dispenses 'ancient Hawaiian' proverbs and provides a calm, supportive presence for the kids." },
+  { id: 'ray_raymundo_rocket', name: "Ray 'Raymundo' Rocket", avatar: "RAY", desc: "Otto and Reggie's widowed father and owner of the Shore Shack; a legendary surfer who balances being a cool dad with responsible parenting." },
+  { id: 'lars_rodriguez', name: "Lars Rodriguez", avatar: "LR", desc: "Twister's bullying older brother; aggressive, competitive, and constantly looks for ways to humiliate Twister and his friends." },
+  { id: 'oliver_van_rosset', name: "Oliver Van Rossum", avatar: "OVR", desc: "The team's scientific rival; highly intelligent and uses technology to analyze sports, often appearing smug or overly analytical." },
+  { id: 'conroy_puck', name: "Conroy Puck", avatar: "CP", desc: "The energetic and slightly eccentric owner of the skate park (Madtown); speaks with a thick Jamaican accent and emphasizes safety and 'positive vibes'." }
+];

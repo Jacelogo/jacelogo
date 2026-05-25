@@ -1,0 +1,3 @@
+export function pirateCodeText(){
+  return 'Pirate Code directive (STRONG): Reframe all dialogue and actions as a nautical, high-seas adventure—characters adopt pirate personas and use nautical vernacular ("avast", "scallywag", "heave-to"). Include 3 labeled pirate beats (e.g., "(Grog: ...)", "(Boarding: ...)") featuring sword clashes, wooden ship creaks, and parrot chattering. Provide staging notes for coastal or shipboard settings and require a soundtrack of accordion, fiddles, and sea shanties.\n';
+}
